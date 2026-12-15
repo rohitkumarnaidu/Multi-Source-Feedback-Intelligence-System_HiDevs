@@ -1,9 +1,83 @@
 # Multi-Source Feedback Intelligence System
 
-This project is automatically generated.
+Aggregates feedback from **Google Play Store**, **Apple App Store (RSS)** and
+**survey CSV exports** — keyless, no API keys needed — then analyses sentiment
+(VADER with confidence scores), detects trends, flags critical issues by
+negative frequency × negativity, and serves a **Streamlit dashboard**,
+a **FastAPI/OpenAPI service** and **weekly PDF reports**.
 
-## Installation
+Demo app (public): **Spotify** (`com.spotify.music` / App Store `324684580`) —
+change two ids in `.env` to monitor any other app.
 
+> Plan of record: [`requirements.md`](requirements.md) · [`TODO.md`](TODO.md)
+> Docs: [Architecture](docs/architecture.md) · [Installation](docs/installation.md) ·
+> [User manual](docs/user_manual.md) · [API guide](docs/api_guide.md) ·
+> [Maintenance & troubleshooting](docs/maintenance.md) · [Case study](docs/case_study.md) ·
+> [Video walkthrough script](docs/video_walkthrough.md)
+
+## Quickstart — offline demo (2 minutes, no network)
 ```sh
 pip install -r requirements.txt
+python scripts/ingest.py --use-sample-data     # 344 sample reviews -> SQLite -> VADER analysis
+streamlit run app.py                            # http://localhost:8501  (click "Load sample data" if your DB is empty, or just open after ingest)
 ```
+In the dashboard: read the KPI row (30-second answer), try the sidebar
+filters (date range / source / sentiment / rating / search), expand the
+🔴 **Crashes & bugs** critical issue, then **Generate weekly PDF report**.
+
+## Live data
+```sh
+python scripts/ingest.py --source all --count 200     # Play (google-play-scraper) + App Store RSS
+python scripts/ingest.py --source csv --csv survey_export.csv
+python scripts/make_report.py --output weekly_report.pdf
+```
+Verified live against Spotify: Play 20/20 and App Store 50/50 fetched+analysed
+(App Store RSS caps at ~50 most-recent per storefront). Re-running ingestion
+never duplicates reviews.
+
+## API (OpenAPI/Swagger)
+```sh
+uvicorn src.api.main:app --port 8000     # Swagger UI: http://localhost:8000/docs
+curl -X POST localhost:8000/ingest/sample-data
+curl "localhost:8000/issues?limit=3"
+curl "localhost:8000/reports/weekly?days=7" -o weekly_report.pdf
+```
+
+## Docker
+```sh
+docker compose up --build   # dashboard :8501, API :8000
+```
+
+## Tests
+```sh
+python -m pytest tests -q                          # 40 tests, offline (fixtures, no network)
+python -m pytest tests -q --cov=src --cov-report=term-missing   # ~95% coverage of src/
+alembic upgrade head                                # create schema via migrations
+```
+
+## How it works
+```
+Play / App Store RSS / CSV ──► fetchers (normalise, retry×3)
+                           ──► ingestion (dedupe, run log) ──► SQLite (`feedback.db`)
+                           ──► analysis (VADER sentiment+confidence, keyword issues)
+                           ──► stats_service ──► Streamlit dashboard
+                                             ──► FastAPI (/docs)
+                                             ──► Weekly PDF (ReportLab + matplotlib)
+```
+Priority score: `negative_count × (1 + neg_ratio) × (1 + max(0, −avg_sentiment))`.
+**Critical** = ≥5 reviews, ≥60% negative, negative average sentiment.
+
+## Configuration
+Copy `.env.example` to `.env` if you need overrides. Key vars:
+`DATABASE_URL` (SQLite default; Postgres-ready), `PLAY_PACKAGE_ID`,
+`APPSTORE_APP_ID`, `APPSTORE_COUNTRY`, `PLAY_COUNT`, `LOG_LEVEL`.
+No secrets are required by any MVP source; never commit `.env`.
+
+## Known limitations (honest list)
+- Play scraping is unofficial → Google may rate-limit; failures are logged in
+  `ingestion_run` and never block other sources. Bundled sample data keeps the demo offline-safe.
+- App Store RSS: ~50 most-recent reviews, one storefront per fetch.
+- VADER is lexicon-based, English-centric: sarcasm/non-English can misclassify;
+  per-review confidence flags uncertainty.
+- Keyword topics are transparent rules, so generic words can occasionally group
+  unrelated reviews (examples are shown for human verification).

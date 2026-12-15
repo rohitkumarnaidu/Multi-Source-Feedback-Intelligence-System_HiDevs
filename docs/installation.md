@@ -1,0 +1,65 @@
+# Installation & Setup Guide
+
+**No API keys are required** for any source in this project:
+Google Play fetching uses the keyless `google-play-scraper`, the App Store
+uses Apple's public RSS feed, and CSV import is a local file. The demo app is
+the public **Spotify** app — change ids in `.env` to monitor any other app.
+
+## Option A — Local (Python 3.11+)
+```sh
+git clone <this-repo> && cd Multi-Source-Feedback-Intelligence-System_HiDevs
+python -m venv venv && source venv/bin/activate   # Windows: venv\Scripts\activate
+pip install -r requirements.txt
+cp .env.example .env        # optional — defaults already point at Spotify + SQLite
+
+# 1) Offline demo with bundled sample data (344 reviews, ~2 seconds):
+python scripts/generate_sample_data.py   # only needed if data/sample/sample_reviews.csv is missing
+python scripts/ingest.py --use-sample-data
+
+# 2) Dashboard:
+streamlit run app.py            # http://localhost:8501
+
+# 3) Optional API (Swagger UI at /docs):
+uvicorn src.api.main:app --port 8000
+
+# 4) Optional weekly PDF:
+python scripts/make_report.py --output weekly_report.pdf
+```
+
+### Live data instead of sample data
+```sh
+python scripts/ingest.py --source all --count 200        # Play + App Store (Spotify)
+python scripts/ingest.py --source csv --csv path/to/export.csv
+```
+Re-running is safe: duplicates are skipped automatically.
+
+## Option B — Docker
+```sh
+docker compose up --build
+# Dashboard: http://localhost:8501   API + Swagger: http://localhost:8000/docs
+```
+Data persists in the `feedback-data` volume. On first open, click
+**“Load sample data”** in the dashboard to seed the demo.
+
+## Configuration (`.env`)
+| Variable | Default | Meaning |
+|---|---|---|
+| `DATABASE_URL` | `sqlite:///./feedback.db` | DB connection (swap in Postgres URL for scale) |
+| `PLAY_PACKAGE_ID` | `com.spotify.music` | Google Play app id to monitor |
+| `APPSTORE_APP_ID` | `324684580` | Apple App Store id (numeric) |
+| `APPSTORE_COUNTRY` | `us` | App Store storefront for the RSS feed |
+| `PLAY_COUNT` | `200` | Max Play reviews per fetch |
+| `LOG_LEVEL` | `INFO` | Logging verbosity |
+
+## Database migrations
+```sh
+alembic upgrade head     # create schema from scratch (or: any app run auto-creates tables for SQLite demo)
+alembic downgrade base   # roll back
+```
+
+## Verify your setup
+```sh
+python -m pytest tests -q                    # 40 tests
+python -m pytest tests -q --cov=src          # coverage report (>80% required; currently ~95%)
+curl http://localhost:8000/health            # {"status":"ok","feedback_count":344}
+```
