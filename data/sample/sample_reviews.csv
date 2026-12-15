@@ -1,0 +1,345 @@
+external_id,source,app_id,author,rating,title,text,date
+sample-csv-0001,csv,com.spotify.music,mike92,5,"The app is clean, fast and works flawlessly every day.","The app is clean, fast and works flawlessly every day.",2026-10-20 17:44:00
+sample-play-0002,play,com.spotify.music,jane_smith,4,"Discovery is amazing, I found so many new artists this week.","Discovery is amazing, I found so many new artists this week.",2026-10-20 19:32:00
+sample-play-0001,play,com.spotify.music,omar_f,5,Sound quality is great and the bass is perfect on my headpho,Sound quality is great and the bass is perfect on my headphones.,2026-10-20 20:15:00
+sample-app-0001,appstore,com.spotify.music,alex_r,5,"Love the new recommendations, it keeps finding great songs f","Love the new recommendations, it keeps finding great songs for me!",2026-10-21 05:05:00
+sample-app-0002,appstore,com.spotify.music,karan_t,5,"The app is clean, fast and works flawlessly every day.","The app is clean, fast and works flawlessly every day.",2026-10-21 05:26:00
+sample-play-0004,play,com.spotify.music,priya.k,4,I wish there was a way to share playlists with friends easil,I wish there was a way to share playlists with friends easily.,2026-10-21 14:02:00
+sample-csv-0004,csv,com.spotify.music,mike92,4,"Downloads work great offline on flights, never had a problem","Downloads work great offline on flights, never had a problem.",2026-10-21 15:24:00
+sample-play-0005,play,com.spotify.music,nina_p,5,Sound quality is great and the bass is perfect on my headpho,Sound quality is great and the bass is perfect on my headphones.,2026-10-21 18:42:00
+sample-csv-0002,csv,com.spotify.music,emma_w,1,"Too many annoying ads between every song now, it's unusable ","Too many annoying ads between every song now, it's unusable and I hate it.",2026-10-21 22:06:00
+sample-play-0003,play,com.spotify.music,nina_p,4,"Downloads work great offline on flights, never had a problem","Downloads work great offline on flights, never had a problem.",2026-10-22 00:05:00
+sample-csv-0003,csv,com.spotify.music,david_c,3,"Pretty good overall, login was slow once this week.","Pretty good overall, login was slow once this week.",2026-10-22 07:16:00
+sample-app-0003,appstore,com.spotify.music,omar_f,5,"The app is clean, fast and works flawlessly every day.","The app is clean, fast and works flawlessly every day.",2026-10-22 19:10:00
+sample-app-0004,appstore,com.spotify.music,sara_m,5,"Love the new recommendations, it keeps finding great songs f","Love the new recommendations, it keeps finding great songs for me!",2026-10-22 19:43:00
+sample-play-0006,play,com.spotify.music,jane_smith,5,"The app is clean, fast and works flawlessly every day.","The app is clean, fast and works flawlessly every day.",2026-10-22 20:08:00
+sample-csv-0006,csv,com.spotify.music,omar_f,3,It would be great if you could add folder organisation for d,It would be great if you could add folder organisation for downloads.,2026-10-22 22:13:00
+sample-csv-0005,csv,com.spotify.music,nina_p,4,"Discovery is amazing, I found so many new artists this week.","Discovery is amazing, I found so many new artists this week.",2026-10-22 22:25:00
+sample-app-0005,appstore,com.spotify.music,david_c,5,"Been using premium for a year, playlists sync offline perfec","Been using premium for a year, playlists sync offline perfectly.",2026-10-23 06:25:00
+sample-play-0007,play,com.spotify.music,mike92,1,"Commercials every two songs, I hate all these annoying ads.","Commercials every two songs, I hate all these annoying ads.",2026-10-23 13:55:00
+sample-play-0008,play,com.spotify.music,david_c,1,"The app freezes when I try to download songs offline, so fru","The app freezes when I try to download songs offline, so frustrating.",2026-10-23 17:29:00
+sample-app-0006,appstore,com.spotify.music,nina_p,2,"Playback stutters and tracks skip by themselves, very buggy ","Playback stutters and tracks skip by themselves, very buggy and broken.",2026-10-24 01:38:00
+sample-csv-0007,csv,com.spotify.music,omar_f,2,Shuffle repeats the same songs and ignores my playlists.,Shuffle repeats the same songs and ignores my playlists.,2026-10-24 04:16:00
+sample-csv-0008,csv,com.spotify.music,karan_t,4,"Downloads work great offline on flights, never had a problem","Downloads work great offline on flights, never had a problem.",2026-10-24 04:38:00
+sample-app-0008,appstore,com.spotify.music,john.doe,1,"Commercials every two songs, I hate all these annoying ads.","Commercials every two songs, I hate all these annoying ads.",2026-10-24 04:58:00
+sample-play-0009,play,com.spotify.music,lisa_ray,1,"It crashed three times today while playing music, awful expe","It crashed three times today while playing music, awful experience.",2026-10-24 04:58:00
+sample-app-0007,appstore,com.spotify.music,priya.k,4,"Downloads work great offline on flights, never had a problem","Downloads work great offline on flights, never had a problem.",2026-10-24 05:48:00
+sample-csv-0009,csv,com.spotify.music,sara_m,4,"Really happy, the suggested songs feature is spot on.","Really happy, the suggested songs feature is spot on.",2026-10-24 17:16:00
+sample-csv-0010,csv,com.spotify.music,lisa_ray,4,"Downloads work great offline on flights, never had a problem","Downloads work great offline on flights, never had a problem.",2026-10-24 18:45:00
+sample-play-0010,play,com.spotify.music,sara_m,2,The new interface is confusing and hard to navigate.,The new interface is confusing and hard to navigate.,2026-10-24 23:56:00
+sample-play-0012,play,com.spotify.music,lisa_ray,1,"Commercials every two songs, I hate all these annoying ads.","Commercials every two songs, I hate all these annoying ads.",2026-10-25 05:49:00
+sample-play-0011,play,com.spotify.music,mia_l,1,Charged twice for my subscription and support never responde,"Charged twice for my subscription and support never responded, terrible billing.",2026-10-25 06:05:00
+sample-play-0014,play,com.spotify.music,priya.k,3,Please add support for lyrics sync on the lock screen.,Please add support for lyrics sync on the lock screen.,2026-10-25 14:45:00
+sample-play-0013,play,com.spotify.music,nina_p,4,"Discovery is amazing, I found so many new artists this week.","Discovery is amazing, I found so many new artists this week.",2026-10-25 19:04:00
+sample-csv-0012,csv,com.spotify.music,mike92,4,"Great experience, customer support replied within an hour wh","Great experience, customer support replied within an hour when I asked.",2026-10-25 19:12:00
+sample-csv-0011,csv,com.spotify.music,omar_f,5,"The app is clean, fast and works flawlessly every day.","The app is clean, fast and works flawlessly every day.",2026-10-25 22:04:00
+sample-app-0009,appstore,com.spotify.music,rohit_s,1,"Commercials every two songs, I hate all these annoying ads.","Commercials every two songs, I hate all these annoying ads.",2026-10-26 01:12:00
+sample-play-0016,play,com.spotify.music,omar_f,2,Shuffle repeats the same songs and ignores my playlists.,Shuffle repeats the same songs and ignores my playlists.,2026-10-26 01:29:00
+sample-play-0015,play,com.spotify.music,sara_m,3,"Pretty good overall, login was slow once this week.","Pretty good overall, login was slow once this week.",2026-10-26 05:08:00
+sample-app-0010,appstore,com.spotify.music,karan_t,1,"It crashed three times today while playing music, awful expe","It crashed three times today while playing music, awful experience.",2026-10-26 08:06:00
+sample-csv-0015,csv,com.spotify.music,john.doe,4,"Really happy, the suggested songs feature is spot on.","Really happy, the suggested songs feature is spot on.",2026-10-26 13:10:00
+sample-play-0019,play,com.spotify.music,alex_r,5,"Been using premium for a year, playlists sync offline perfec","Been using premium for a year, playlists sync offline perfectly.",2026-10-26 13:37:00
+sample-csv-0017,csv,com.spotify.music,omar_f,5,Sound quality is great and the bass is perfect on my headpho,Sound quality is great and the bass is perfect on my headphones.,2026-10-26 14:54:00
+sample-play-0018,play,com.spotify.music,jane_smith,5,"Love the new recommendations, it keeps finding great songs f","Love the new recommendations, it keeps finding great songs for me!",2026-10-26 18:03:00
+sample-csv-0014,csv,com.spotify.music,sara_m,4,"Great experience, customer support replied within an hour wh","Great experience, customer support replied within an hour when I asked.",2026-10-26 19:10:00
+sample-play-0017,play,com.spotify.music,lisa_ray,2,"Can't find my downloaded songs, downloads disappear after re","Can't find my downloaded songs, downloads disappear after restart.",2026-10-27 02:15:00
+sample-csv-0016,csv,com.spotify.music,mike92,4,"Great experience, customer support replied within an hour wh","Great experience, customer support replied within an hour when I asked.",2026-10-27 02:18:00
+sample-csv-0013,csv,com.spotify.music,priya.k,1,The app crashes every time I open a playlist since the updat,"The app crashes every time I open a playlist since the update, terrible and frustrating.",2026-10-27 05:06:00
+sample-app-0011,appstore,com.spotify.music,omar_f,5,"Been using premium for a year, playlists sync offline perfec","Been using premium for a year, playlists sync offline perfectly.",2026-10-27 22:15:00
+sample-play-0023,play,com.spotify.music,emma_w,2,Song stops and buffering keeps pausing playback all the time,"Song stops and buffering keeps pausing playback all the time, annoying.",2026-10-27 23:56:00
+sample-app-0012,appstore,com.spotify.music,alex_r,2,"Can't find my downloaded songs, downloads disappear after re","Can't find my downloaded songs, downloads disappear after restart.",2026-10-28 02:20:00
+sample-play-0022,play,com.spotify.music,david_c,2,Song stops and buffering keeps pausing playback all the time,"Song stops and buffering keeps pausing playback all the time, annoying.",2026-10-28 06:06:00
+sample-play-0020,play,com.spotify.music,nina_p,5,"Love the new recommendations, it keeps finding great songs f","Love the new recommendations, it keeps finding great songs for me!",2026-10-28 06:15:00
+sample-play-0021,play,com.spotify.music,sara_m,5,"The app is clean, fast and works flawlessly every day.","The app is clean, fast and works flawlessly every day.",2026-10-28 06:36:00
+sample-play-0026,play,com.spotify.music,alex_r,4,I wish there was a way to share playlists with friends easil,I wish there was a way to share playlists with friends easily.,2026-10-28 13:05:00
+sample-play-0025,play,com.spotify.music,john.doe,5,"The app is clean, fast and works flawlessly every day.","The app is clean, fast and works flawlessly every day.",2026-10-28 15:47:00
+sample-play-0027,play,com.spotify.music,jane_smith,1,Login fails with a verification error and my password is rej,Login fails with a verification error and my password is rejected.,2026-10-28 16:40:00
+sample-csv-0018,csv,com.spotify.music,john.doe,3,Please add support for lyrics sync on the lock screen.,Please add support for lyrics sync on the lock screen.,2026-10-28 21:59:00
+sample-app-0013,appstore,com.spotify.music,david_c,4,I wish there was a way to share playlists with friends easil,I wish there was a way to share playlists with friends easily.,2026-10-28 22:13:00
+sample-play-0028,play,com.spotify.music,jane_smith,2,It keeps freezing and the playback stops midway through song,"It keeps freezing and the playback stops midway through songs, hate it.",2026-10-29 01:35:00
+sample-play-0024,play,com.spotify.music,omar_f,5,"Love the new recommendations, it keeps finding great songs f","Love the new recommendations, it keeps finding great songs for me!",2026-10-29 05:45:00
+sample-play-0032,play,com.spotify.music,jane_smith,5,"Been using premium for a year, playlists sync offline perfec","Been using premium for a year, playlists sync offline perfectly.",2026-10-29 17:56:00
+sample-play-0030,play,com.spotify.music,mia_l,2,The paywall for offline downloads is ridiculous at this pric,"The paywall for offline downloads is ridiculous at this price, awful value.",2026-10-29 19:42:00
+sample-app-0014,appstore,com.spotify.music,mike92,4,"Really happy, the suggested songs feature is spot on.","Really happy, the suggested songs feature is spot on.",2026-10-29 23:37:00
+sample-play-0029,play,com.spotify.music,emma_w,2,Shuffle repeats the same songs and ignores my playlists.,Shuffle repeats the same songs and ignores my playlists.,2026-10-29 23:57:00
+sample-csv-0019,csv,com.spotify.music,karan_t,3,Can you add an equalizer preset for podcasts? Would love tha,Can you add an equalizer preset for podcasts? Would love that.,2026-10-30 01:51:00
+sample-play-0031,play,com.spotify.music,mia_l,4,"Discovery is amazing, I found so many new artists this week.","Discovery is amazing, I found so many new artists this week.",2026-10-30 07:47:00
+sample-play-0033,play,com.spotify.music,sara_m,2,The app is so slow and sluggish on my older phone.,The app is so slow and sluggish on my older phone.,2026-10-30 15:24:00
+sample-play-0035,play,com.spotify.music,karan_t,5,Sound quality is great and the bass is perfect on my headpho,Sound quality is great and the bass is perfect on my headphones.,2026-10-30 18:25:00
+sample-play-0037,play,com.spotify.music,alex_r,5,"The app is clean, fast and works flawlessly every day.","The app is clean, fast and works flawlessly every day.",2026-10-30 20:11:00
+sample-play-0038,play,com.spotify.music,rohit_s,3,"Decent app, battery use could be better but acceptable.","Decent app, battery use could be better but acceptable.",2026-10-31 01:22:00
+sample-play-0034,play,com.spotify.music,sara_m,4,"Discovery is amazing, I found so many new artists this week.","Discovery is amazing, I found so many new artists this week.",2026-10-31 02:22:00
+sample-play-0036,play,com.spotify.music,alex_r,4,"Downloads work great offline on flights, never had a problem","Downloads work great offline on flights, never had a problem.",2026-10-31 08:32:00
+sample-play-0040,play,com.spotify.music,omar_f,2,The new interface is confusing and hard to navigate.,The new interface is confusing and hard to navigate.,2026-10-31 15:46:00
+sample-app-0016,appstore,com.spotify.music,nina_p,1,"It crashed three times today while playing music, awful expe","It crashed three times today while playing music, awful experience.",2026-10-31 23:27:00
+sample-play-0041,play,com.spotify.music,sara_m,5,"Been using premium for a year, playlists sync offline perfec","Been using premium for a year, playlists sync offline perfectly.",2026-11-01 00:44:00
+sample-app-0015,appstore,com.spotify.music,jane_smith,3,Can you add an equalizer preset for podcasts? Would love tha,Can you add an equalizer preset for podcasts? Would love that.,2026-11-01 05:43:00
+sample-play-0039,play,com.spotify.music,alex_r,4,"Really happy, the suggested songs feature is spot on.","Really happy, the suggested songs feature is spot on.",2026-11-01 06:12:00
+sample-play-0043,play,com.spotify.music,omar_f,5,"Been using premium for a year, playlists sync offline perfec","Been using premium for a year, playlists sync offline perfectly.",2026-11-01 18:32:00
+sample-play-0045,play,com.spotify.music,lisa_ray,5,Sound quality is great and the bass is perfect on my headpho,Sound quality is great and the bass is perfect on my headphones.,2026-11-01 19:30:00
+sample-csv-0020,csv,com.spotify.music,mike92,4,"Discovery is amazing, I found so many new artists this week.","Discovery is amazing, I found so many new artists this week.",2026-11-01 19:43:00
+sample-app-0018,appstore,com.spotify.music,john.doe,3,"Decent app, battery use could be better but acceptable.","Decent app, battery use could be better but acceptable.",2026-11-02 00:35:00
+sample-app-0017,appstore,com.spotify.music,nina_p,3,"Works fine most days, occasionally the shuffle is odd.","Works fine most days, occasionally the shuffle is odd.",2026-11-02 00:43:00
+sample-play-0044,play,com.spotify.music,priya.k,4,I wish there was a way to share playlists with friends easil,I wish there was a way to share playlists with friends easily.,2026-11-02 04:42:00
+sample-play-0042,play,com.spotify.music,lisa_ray,3,It would be great if you could add folder organisation for d,It would be great if you could add folder organisation for downloads.,2026-11-02 06:38:00
+sample-play-0046,play,com.spotify.music,lisa_ray,4,"Really happy, the suggested songs feature is spot on.","Really happy, the suggested songs feature is spot on.",2026-11-02 08:36:00
+sample-app-0019,appstore,com.spotify.music,omar_f,1,Charged twice for my subscription and support never responde,"Charged twice for my subscription and support never responded, terrible billing.",2026-11-02 15:29:00
+sample-play-0048,play,com.spotify.music,alex_r,2,The app is so slow and sluggish on my older phone.,The app is so slow and sluggish on my older phone.,2026-11-02 17:51:00
+sample-play-0049,play,com.spotify.music,david_c,4,"Downloads work great offline on flights, never had a problem","Downloads work great offline on flights, never had a problem.",2026-11-02 21:15:00
+sample-app-0021,appstore,com.spotify.music,mia_l,4,"Discovery is amazing, I found so many new artists this week.","Discovery is amazing, I found so many new artists this week.",2026-11-03 03:28:00
+sample-csv-0021,csv,com.spotify.music,mike92,3,"Pretty good overall, login was slow once this week.","Pretty good overall, login was slow once this week.",2026-11-03 04:27:00
+sample-app-0022,appstore,com.spotify.music,lisa_ray,4,I wish there was a way to share playlists with friends easil,I wish there was a way to share playlists with friends easily.,2026-11-03 04:31:00
+sample-app-0020,appstore,com.spotify.music,nina_p,4,"Great experience, customer support replied within an hour wh","Great experience, customer support replied within an hour when I asked.",2026-11-03 05:38:00
+sample-play-0047,play,com.spotify.music,karan_t,2,It keeps freezing and the playback stops midway through song,"It keeps freezing and the playback stops midway through songs, hate it.",2026-11-03 08:44:00
+sample-play-0050,play,com.spotify.music,sara_m,3,Can you add an equalizer preset for podcasts? Would love tha,Can you add an equalizer preset for podcasts? Would love that.,2026-11-03 19:24:00
+sample-play-0051,play,com.spotify.music,alex_r,4,"Really happy, the suggested songs feature is spot on.","Really happy, the suggested songs feature is spot on.",2026-11-04 01:21:00
+sample-play-0052,play,com.spotify.music,mia_l,2,Shuffle repeats the same songs and ignores my playlists.,Shuffle repeats the same songs and ignores my playlists.,2026-11-04 01:24:00
+sample-app-0023,appstore,com.spotify.music,lisa_ray,3,"Works fine most days, occasionally the shuffle is odd.","Works fine most days, occasionally the shuffle is odd.",2026-11-04 01:34:00
+sample-csv-0022,csv,com.spotify.music,john.doe,4,"Downloads work great offline on flights, never had a problem","Downloads work great offline on flights, never had a problem.",2026-11-04 06:24:00
+sample-app-0024,appstore,com.spotify.music,john.doe,5,"Love the new recommendations, it keeps finding great songs f","Love the new recommendations, it keeps finding great songs for me!",2026-11-04 16:55:00
+sample-play-0056,play,com.spotify.music,john.doe,4,"Really happy, the suggested songs feature is spot on.","Really happy, the suggested songs feature is spot on.",2026-11-04 18:29:00
+sample-play-0055,play,com.spotify.music,priya.k,5,"Love the new recommendations, it keeps finding great songs f","Love the new recommendations, it keeps finding great songs for me!",2026-11-05 00:37:00
+sample-app-0025,appstore,com.spotify.music,alex_r,3,"Pretty good overall, login was slow once this week.","Pretty good overall, login was slow once this week.",2026-11-05 01:16:00
+sample-play-0054,play,com.spotify.music,david_c,2,The paywall for offline downloads is ridiculous at this pric,"The paywall for offline downloads is ridiculous at this price, awful value.",2026-11-05 02:58:00
+sample-play-0053,play,com.spotify.music,jane_smith,4,"Really happy, the suggested songs feature is spot on.","Really happy, the suggested songs feature is spot on.",2026-11-05 03:01:00
+sample-play-0057,play,com.spotify.music,jane_smith,2,The app is so slow and sluggish on my older phone.,The app is so slow and sluggish on my older phone.,2026-11-05 15:36:00
+sample-app-0026,appstore,com.spotify.music,sara_m,3,"Works fine most days, occasionally the shuffle is odd.","Works fine most days, occasionally the shuffle is odd.",2026-11-05 19:12:00
+sample-csv-0024,csv,com.spotify.music,nina_p,5,"The app is clean, fast and works flawlessly every day.","The app is clean, fast and works flawlessly every day.",2026-11-05 21:06:00
+sample-play-0058,play,com.spotify.music,karan_t,5,Sound quality is great and the bass is perfect on my headpho,Sound quality is great and the bass is perfect on my headphones.,2026-11-05 23:10:00
+sample-csv-0023,csv,com.spotify.music,alex_r,3,Can you add an equalizer preset for podcasts? Would love tha,Can you add an equalizer preset for podcasts? Would love that.,2026-11-05 23:14:00
+sample-csv-0025,csv,com.spotify.music,priya.k,4,"Downloads work great offline on flights, never had a problem","Downloads work great offline on flights, never had a problem.",2026-11-06 13:22:00
+sample-play-0061,play,com.spotify.music,nina_p,5,"The app is clean, fast and works flawlessly every day.","The app is clean, fast and works flawlessly every day.",2026-11-06 17:46:00
+sample-play-0059,play,com.spotify.music,priya.k,4,"Discovery is amazing, I found so many new artists this week.","Discovery is amazing, I found so many new artists this week.",2026-11-06 18:04:00
+sample-app-0029,appstore,com.spotify.music,john.doe,3,"It's okay, does the job but nothing special.","It's okay, does the job but nothing special.",2026-11-06 20:20:00
+sample-app-0027,appstore,com.spotify.music,karan_t,4,Would be nice if you could add a sleep timer for podcasts.,Would be nice if you could add a sleep timer for podcasts.,2026-11-06 21:54:00
+sample-app-0028,appstore,com.spotify.music,priya.k,3,"Pretty good overall, login was slow once this week.","Pretty good overall, login was slow once this week.",2026-11-06 22:00:00
+sample-play-0060,play,com.spotify.music,jane_smith,2,The app is so slow and sluggish on my older phone.,The app is so slow and sluggish on my older phone.,2026-11-06 23:40:00
+sample-csv-0026,csv,com.spotify.music,mia_l,4,"Really happy, the suggested songs feature is spot on.","Really happy, the suggested songs feature is spot on.",2026-11-07 05:49:00
+sample-app-0031,appstore,com.spotify.music,john.doe,4,"Discovery is amazing, I found so many new artists this week.","Discovery is amazing, I found so many new artists this week.",2026-11-07 14:18:00
+sample-play-0065,play,com.spotify.music,lisa_ray,4,"Really happy, the suggested songs feature is spot on.","Really happy, the suggested songs feature is spot on.",2026-11-07 18:05:00
+sample-app-0030,appstore,com.spotify.music,lisa_ray,4,"Great experience, customer support replied within an hour wh","Great experience, customer support replied within an hour when I asked.",2026-11-07 19:44:00
+sample-play-0064,play,com.spotify.music,david_c,5,"The app is clean, fast and works flawlessly every day.","The app is clean, fast and works flawlessly every day.",2026-11-07 20:56:00
+sample-play-0063,play,com.spotify.music,karan_t,4,"Downloads work great offline on flights, never had a problem","Downloads work great offline on flights, never had a problem.",2026-11-07 22:11:00
+sample-app-0032,appstore,com.spotify.music,rohit_s,4,"Downloads work great offline on flights, never had a problem","Downloads work great offline on flights, never had a problem.",2026-11-07 23:30:00
+sample-play-0062,play,com.spotify.music,emma_w,4,"Really happy, the suggested songs feature is spot on.","Really happy, the suggested songs feature is spot on.",2026-11-08 02:36:00
+sample-csv-0027,csv,com.spotify.music,john.doe,4,"Great experience, customer support replied within an hour wh","Great experience, customer support replied within an hour when I asked.",2026-11-08 05:21:00
+sample-play-0066,play,com.spotify.music,jane_smith,5,Sound quality is great and the bass is perfect on my headpho,Sound quality is great and the bass is perfect on my headphones.,2026-11-08 15:46:00
+sample-app-0033,appstore,com.spotify.music,john.doe,4,"Great experience, customer support replied within an hour wh","Great experience, customer support replied within an hour when I asked.",2026-11-08 17:12:00
+sample-play-0067,play,com.spotify.music,jane_smith,5,"Love the new recommendations, it keeps finding great songs f","Love the new recommendations, it keeps finding great songs for me!",2026-11-08 19:23:00
+sample-app-0035,appstore,com.spotify.music,jane_smith,2,The new interface is confusing and hard to navigate.,The new interface is confusing and hard to navigate.,2026-11-08 20:02:00
+sample-play-0068,play,com.spotify.music,mike92,4,"Downloads work great offline on flights, never had a problem","Downloads work great offline on flights, never had a problem.",2026-11-08 21:30:00
+sample-app-0034,appstore,com.spotify.music,mia_l,5,Sound quality is great and the bass is perfect on my headpho,Sound quality is great and the bass is perfect on my headphones.,2026-11-09 04:38:00
+sample-csv-0028,csv,com.spotify.music,mia_l,3,"It's okay, does the job but nothing special.","It's okay, does the job but nothing special.",2026-11-09 08:55:00
+sample-app-0036,appstore,com.spotify.music,david_c,2,"Can't find my downloaded songs, downloads disappear after re","Can't find my downloaded songs, downloads disappear after restart.",2026-11-09 21:05:00
+sample-app-0038,appstore,com.spotify.music,john.doe,4,"Really happy, the suggested songs feature is spot on.","Really happy, the suggested songs feature is spot on.",2026-11-10 02:58:00
+sample-play-0069,play,com.spotify.music,lisa_ray,3,"Pretty good overall, login was slow once this week.","Pretty good overall, login was slow once this week.",2026-11-10 03:07:00
+sample-app-0037,appstore,com.spotify.music,karan_t,3,"Works fine most days, occasionally the shuffle is odd.","Works fine most days, occasionally the shuffle is odd.",2026-11-10 07:38:00
+sample-play-0070,play,com.spotify.music,karan_t,1,"Crashes constantly on my phone, update broke everything, wor","Crashes constantly on my phone, update broke everything, worst bug ever.",2026-11-10 08:43:00
+sample-app-0039,appstore,com.spotify.music,john.doe,4,"Discovery is amazing, I found so many new artists this week.","Discovery is amazing, I found so many new artists this week.",2026-11-10 15:48:00
+sample-app-0040,appstore,com.spotify.music,mike92,5,Sound quality is great and the bass is perfect on my headpho,Sound quality is great and the bass is perfect on my headphones.,2026-11-10 17:15:00
+sample-play-0073,play,com.spotify.music,rohit_s,3,"Works fine most days, occasionally the shuffle is odd.","Works fine most days, occasionally the shuffle is odd.",2026-11-10 20:50:00
+sample-play-0072,play,com.spotify.music,omar_f,3,"It's okay, does the job but nothing special.","It's okay, does the job but nothing special.",2026-11-10 21:44:00
+sample-play-0071,play,com.spotify.music,alex_r,5,"The app is clean, fast and works flawlessly every day.","The app is clean, fast and works flawlessly every day.",2026-11-11 02:44:00
+sample-play-0076,play,com.spotify.music,mia_l,1,"Commercials every two songs, I hate all these annoying ads.","Commercials every two songs, I hate all these annoying ads.",2026-11-11 20:01:00
+sample-play-0074,play,com.spotify.music,lisa_ray,3,"Decent app, battery use could be better but acceptable.","Decent app, battery use could be better but acceptable.",2026-11-11 21:38:00
+sample-play-0075,play,com.spotify.music,david_c,5,"The app is clean, fast and works flawlessly every day.","The app is clean, fast and works flawlessly every day.",2026-11-11 21:44:00
+sample-app-0042,appstore,com.spotify.music,jane_smith,4,"Really happy, the suggested songs feature is spot on.","Really happy, the suggested songs feature is spot on.",2026-11-12 02:05:00
+sample-app-0041,appstore,com.spotify.music,priya.k,1,Login fails with a verification error and my password is rej,Login fails with a verification error and my password is rejected.,2026-11-12 08:09:00
+sample-csv-0030,csv,com.spotify.music,emma_w,4,"Downloads work great offline on flights, never had a problem","Downloads work great offline on flights, never had a problem.",2026-11-12 14:30:00
+sample-app-0044,appstore,com.spotify.music,john.doe,4,"Great experience, customer support replied within an hour wh","Great experience, customer support replied within an hour when I asked.",2026-11-12 17:21:00
+sample-csv-0029,csv,com.spotify.music,lisa_ray,1,"Crashes constantly on my phone, update broke everything, wor","Crashes constantly on my phone, update broke everything, worst bug ever.",2026-11-12 20:36:00
+sample-app-0045,appstore,com.spotify.music,lisa_ray,3,"It's okay, does the job but nothing special.","It's okay, does the job but nothing special.",2026-11-13 00:52:00
+sample-app-0043,appstore,com.spotify.music,omar_f,4,"Really happy, the suggested songs feature is spot on.","Really happy, the suggested songs feature is spot on.",2026-11-13 02:58:00
+sample-app-0046,appstore,com.spotify.music,rohit_s,2,The app is so slow and sluggish on my older phone.,The app is so slow and sluggish on my older phone.,2026-11-13 12:42:00
+sample-play-0079,play,com.spotify.music,john.doe,5,"Been using premium for a year, playlists sync offline perfec","Been using premium for a year, playlists sync offline perfectly.",2026-11-13 13:13:00
+sample-play-0077,play,com.spotify.music,mia_l,1,Support never responded to my refund request.,Support never responded to my refund request.,2026-11-13 22:07:00
+sample-play-0080,play,com.spotify.music,jane_smith,2,Song stops and buffering keeps pausing playback all the time,"Song stops and buffering keeps pausing playback all the time, annoying.",2026-11-14 03:07:00
+sample-play-0078,play,com.spotify.music,omar_f,3,It would be great if you could add folder organisation for d,It would be great if you could add folder organisation for downloads.,2026-11-14 04:23:00
+sample-play-0081,play,com.spotify.music,mia_l,4,"Discovery is amazing, I found so many new artists this week.","Discovery is amazing, I found so many new artists this week.",2026-11-14 12:35:00
+sample-csv-0032,csv,com.spotify.music,mia_l,3,It would be great if you could add folder organisation for d,It would be great if you could add folder organisation for downloads.,2026-11-14 21:32:00
+sample-play-0084,play,com.spotify.music,mia_l,2,The new interface is confusing and hard to navigate.,The new interface is confusing and hard to navigate.,2026-11-15 01:21:00
+sample-csv-0031,csv,com.spotify.music,lisa_ray,3,Please add support for lyrics sync on the lock screen.,Please add support for lyrics sync on the lock screen.,2026-11-15 02:07:00
+sample-play-0082,play,com.spotify.music,rohit_s,5,"Been using premium for a year, playlists sync offline perfec","Been using premium for a year, playlists sync offline perfectly.",2026-11-15 03:15:00
+sample-play-0083,play,com.spotify.music,mia_l,3,"Works fine most days, occasionally the shuffle is odd.","Works fine most days, occasionally the shuffle is odd.",2026-11-15 07:32:00
+sample-csv-0033,csv,com.spotify.music,sara_m,4,"Really happy, the suggested songs feature is spot on.","Really happy, the suggested songs feature is spot on.",2026-11-15 18:44:00
+sample-play-0085,play,com.spotify.music,mia_l,4,"Great experience, customer support replied within an hour wh","Great experience, customer support replied within an hour when I asked.",2026-11-15 21:53:00
+sample-csv-0035,csv,com.spotify.music,lisa_ray,1,Login fails with a verification error and my password is rej,Login fails with a verification error and my password is rejected.,2026-11-16 00:24:00
+sample-csv-0034,csv,com.spotify.music,jane_smith,4,"Great experience, customer support replied within an hour wh","Great experience, customer support replied within an hour when I asked.",2026-11-16 01:02:00
+sample-play-0086,play,com.spotify.music,lisa_ray,4,"Really happy, the suggested songs feature is spot on.","Really happy, the suggested songs feature is spot on.",2026-11-16 05:30:00
+sample-app-0048,appstore,com.spotify.music,emma_w,5,"The app is clean, fast and works flawlessly every day.","The app is clean, fast and works flawlessly every day.",2026-11-16 16:04:00
+sample-app-0049,appstore,com.spotify.music,mia_l,2,Adverts play louder than the music and there are so many ads,"Adverts play louder than the music and there are so many ads, worst experience.",2026-11-17 00:41:00
+sample-app-0047,appstore,com.spotify.music,mia_l,3,"Pretty good overall, login was slow once this week.","Pretty good overall, login was slow once this week.",2026-11-17 02:00:00
+sample-app-0050,appstore,com.spotify.music,mia_l,2,The app is so slow and sluggish on my older phone.,The app is so slow and sluggish on my older phone.,2026-11-17 05:24:00
+sample-play-0087,play,com.spotify.music,priya.k,2,The app is so slow and sluggish on my older phone.,The app is so slow and sluggish on my older phone.,2026-11-17 06:21:00
+sample-play-0090,play,com.spotify.music,nina_p,4,"Really happy, the suggested songs feature is spot on.","Really happy, the suggested songs feature is spot on.",2026-11-17 17:10:00
+sample-app-0051,appstore,com.spotify.music,sara_m,4,I wish there was a way to share playlists with friends easil,I wish there was a way to share playlists with friends easily.,2026-11-17 19:40:00
+sample-play-0088,play,com.spotify.music,karan_t,1,"It crashed three times today while playing music, awful expe","It crashed three times today while playing music, awful experience.",2026-11-17 21:57:00
+sample-play-0089,play,com.spotify.music,david_c,4,"Discovery is amazing, I found so many new artists this week.","Discovery is amazing, I found so many new artists this week.",2026-11-17 23:23:00
+sample-app-0052,appstore,com.spotify.music,lisa_ray,3,"It's okay, does the job but nothing special.","It's okay, does the job but nothing special.",2026-11-18 01:06:00
+sample-play-0092,play,com.spotify.music,omar_f,3,"Decent app, battery use could be better but acceptable.","Decent app, battery use could be better but acceptable.",2026-11-18 12:57:00
+sample-app-0053,appstore,com.spotify.music,omar_f,2,The new interface is confusing and hard to navigate.,The new interface is confusing and hard to navigate.,2026-11-18 14:28:00
+sample-csv-0037,csv,com.spotify.music,nina_p,4,"Downloads work great offline on flights, never had a problem","Downloads work great offline on flights, never had a problem.",2026-11-18 15:15:00
+sample-csv-0036,csv,com.spotify.music,rohit_s,3,"Works fine most days, occasionally the shuffle is odd.","Works fine most days, occasionally the shuffle is odd.",2026-11-18 20:29:00
+sample-play-0093,play,com.spotify.music,john.doe,1,Support never responded to my refund request.,Support never responded to my refund request.,2026-11-18 21:01:00
+sample-play-0091,play,com.spotify.music,lisa_ray,5,"The app is clean, fast and works flawlessly every day.","The app is clean, fast and works flawlessly every day.",2026-11-19 06:09:00
+sample-app-0054,appstore,com.spotify.music,mia_l,4,"Great experience, customer support replied within an hour wh","Great experience, customer support replied within an hour when I asked.",2026-11-19 13:58:00
+sample-app-0056,appstore,com.spotify.music,omar_f,1,"Commercials every two songs, I hate all these annoying ads.","Commercials every two songs, I hate all these annoying ads.",2026-11-19 16:40:00
+sample-csv-0038,csv,com.spotify.music,sara_m,3,"Decent app, battery use could be better but acceptable.","Decent app, battery use could be better but acceptable.",2026-11-19 21:49:00
+sample-play-0094,play,com.spotify.music,priya.k,5,"Been using premium for a year, playlists sync offline perfec","Been using premium for a year, playlists sync offline perfectly.",2026-11-20 02:02:00
+sample-app-0055,appstore,com.spotify.music,karan_t,3,Can you add an equalizer preset for podcasts? Would love tha,Can you add an equalizer preset for podcasts? Would love that.,2026-11-20 07:16:00
+sample-play-0097,play,com.spotify.music,nina_p,5,"The app is clean, fast and works flawlessly every day.","The app is clean, fast and works flawlessly every day.",2026-11-20 15:29:00
+sample-app-0058,appstore,com.spotify.music,rohit_s,3,Can you add an equalizer preset for podcasts? Would love tha,Can you add an equalizer preset for podcasts? Would love that.,2026-11-20 19:55:00
+sample-app-0057,appstore,com.spotify.music,karan_t,4,"Great experience, customer support replied within an hour wh","Great experience, customer support replied within an hour when I asked.",2026-11-20 20:53:00
+sample-play-0096,play,com.spotify.music,mike92,1,"Too many annoying ads between every song now, it's unusable ","Too many annoying ads between every song now, it's unusable and I hate it.",2026-11-20 22:51:00
+sample-play-0095,play,com.spotify.music,david_c,4,"Downloads work great offline on flights, never had a problem","Downloads work great offline on flights, never had a problem.",2026-11-21 01:11:00
+sample-csv-0039,csv,com.spotify.music,alex_r,1,Charged twice for my subscription and support never responde,"Charged twice for my subscription and support never responded, terrible billing.",2026-11-21 05:23:00
+sample-play-0098,play,com.spotify.music,lisa_ray,2,"Premium is too expensive for students, ridiculous price went","Premium is too expensive for students, ridiculous price went up again.",2026-11-21 08:23:00
+sample-play-0100,play,com.spotify.music,priya.k,4,"Great experience, customer support replied within an hour wh","Great experience, customer support replied within an hour when I asked.",2026-11-21 13:02:00
+sample-play-0099,play,com.spotify.music,rohit_s,3,Can you add an equalizer preset for podcasts? Would love tha,Can you add an equalizer preset for podcasts? Would love that.,2026-11-22 02:58:00
+sample-play-0101,play,com.spotify.music,omar_f,4,"Downloads work great offline on flights, never had a problem","Downloads work great offline on flights, never had a problem.",2026-11-22 05:08:00
+sample-app-0059,appstore,com.spotify.music,omar_f,2,Battery drains so fast with this app running in the backgrou,Battery drains so fast with this app running in the background.,2026-11-22 05:20:00
+sample-csv-0040,csv,com.spotify.music,rohit_s,5,"Been using premium for a year, playlists sync offline perfec","Been using premium for a year, playlists sync offline perfectly.",2026-11-22 05:26:00
+sample-play-0103,play,com.spotify.music,priya.k,2,The app is so slow and sluggish on my older phone.,The app is so slow and sluggish on my older phone.,2026-11-22 18:07:00
+sample-app-0060,appstore,com.spotify.music,mia_l,4,"Discovery is amazing, I found so many new artists this week.","Discovery is amazing, I found so many new artists this week.",2026-11-22 18:28:00
+sample-play-0102,play,com.spotify.music,alex_r,2,After the update my playlists changed and features were remo,After the update my playlists changed and features were removed.,2026-11-22 23:34:00
+sample-csv-0041,csv,com.spotify.music,alex_r,2,The new interface is confusing and hard to navigate.,The new interface is confusing and hard to navigate.,2026-11-23 07:26:00
+sample-app-0061,appstore,com.spotify.music,alex_r,5,"Love the new recommendations, it keeps finding great songs f","Love the new recommendations, it keeps finding great songs for me!",2026-11-23 08:40:00
+sample-play-0104,play,com.spotify.music,mia_l,5,Sound quality is great and the bass is perfect on my headpho,Sound quality is great and the bass is perfect on my headphones.,2026-11-23 16:50:00
+sample-app-0064,appstore,com.spotify.music,mike92,4,Would be nice if you could add a sleep timer for podcasts.,Would be nice if you could add a sleep timer for podcasts.,2026-11-23 17:07:00
+sample-app-0062,appstore,com.spotify.music,emma_w,4,"Discovery is amazing, I found so many new artists this week.","Discovery is amazing, I found so many new artists this week.",2026-11-23 18:37:00
+sample-play-0105,play,com.spotify.music,john.doe,5,"Been using premium for a year, playlists sync offline perfec","Been using premium for a year, playlists sync offline perfectly.",2026-11-23 19:37:00
+sample-play-0107,play,com.spotify.music,david_c,4,"Great experience, customer support replied within an hour wh","Great experience, customer support replied within an hour when I asked.",2026-11-23 23:32:00
+sample-play-0106,play,com.spotify.music,lisa_ray,1,"Too many annoying ads between every song now, it's unusable ","Too many annoying ads between every song now, it's unusable and I hate it.",2026-11-24 01:33:00
+sample-app-0063,appstore,com.spotify.music,mike92,5,"Been using premium for a year, playlists sync offline perfec","Been using premium for a year, playlists sync offline perfectly.",2026-11-24 07:00:00
+sample-app-0065,appstore,com.spotify.music,rohit_s,1,Support never responded to my refund request.,Support never responded to my refund request.,2026-11-24 12:03:00
+sample-csv-0042,csv,com.spotify.music,lisa_ray,3,"Decent app, battery use could be better but acceptable.","Decent app, battery use could be better but acceptable.",2026-11-24 13:46:00
+sample-play-0108,play,com.spotify.music,omar_f,2,The paywall for offline downloads is ridiculous at this pric,"The paywall for offline downloads is ridiculous at this price, awful value.",2026-11-24 16:04:00
+sample-app-0067,appstore,com.spotify.music,lisa_ray,2,The new interface is confusing and hard to navigate.,The new interface is confusing and hard to navigate.,2026-11-24 22:24:00
+sample-app-0068,appstore,com.spotify.music,mia_l,3,"It's okay, does the job but nothing special.","It's okay, does the job but nothing special.",2026-11-25 01:06:00
+sample-app-0066,appstore,com.spotify.music,priya.k,2,"Can't find my downloaded songs, downloads disappear after re","Can't find my downloaded songs, downloads disappear after restart.",2026-11-25 03:45:00
+sample-play-0110,play,com.spotify.music,emma_w,5,"The app is clean, fast and works flawlessly every day.","The app is clean, fast and works flawlessly every day.",2026-11-25 15:20:00
+sample-play-0109,play,com.spotify.music,rohit_s,4,"Great experience, customer support replied within an hour wh","Great experience, customer support replied within an hour when I asked.",2026-11-25 19:26:00
+sample-play-0111,play,com.spotify.music,nina_p,1,"Too many annoying ads between every song now, it's unusable ","Too many annoying ads between every song now, it's unusable and I hate it.",2026-11-25 23:51:00
+sample-csv-0045,csv,com.spotify.music,john.doe,2,Shuffle repeats the same songs and ignores my playlists.,Shuffle repeats the same songs and ignores my playlists.,2026-11-26 01:55:00
+sample-csv-0043,csv,com.spotify.music,priya.k,1,"Too many annoying ads between every song now, it's unusable ","Too many annoying ads between every song now, it's unusable and I hate it.",2026-11-26 03:04:00
+sample-csv-0044,csv,com.spotify.music,emma_w,3,It would be great if you could add folder organisation for d,It would be great if you could add folder organisation for downloads.,2026-11-26 05:21:00
+sample-play-0114,play,com.spotify.music,priya.k,4,"Really happy, the suggested songs feature is spot on.","Really happy, the suggested songs feature is spot on.",2026-11-26 17:55:00
+sample-play-0113,play,com.spotify.music,nina_p,5,"Love the new recommendations, it keeps finding great songs f","Love the new recommendations, it keeps finding great songs for me!",2026-11-26 19:51:00
+sample-csv-0047,csv,com.spotify.music,emma_w,5,"The app is clean, fast and works flawlessly every day.","The app is clean, fast and works flawlessly every day.",2026-11-26 20:01:00
+sample-csv-0046,csv,com.spotify.music,karan_t,5,Sound quality is great and the bass is perfect on my headpho,Sound quality is great and the bass is perfect on my headphones.,2026-11-26 23:54:00
+sample-play-0116,play,com.spotify.music,jane_smith,5,"The app is clean, fast and works flawlessly every day.","The app is clean, fast and works flawlessly every day.",2026-11-27 02:21:00
+sample-play-0112,play,com.spotify.music,sara_m,4,"Great experience, customer support replied within an hour wh","Great experience, customer support replied within an hour when I asked.",2026-11-27 06:32:00
+sample-play-0115,play,com.spotify.music,sara_m,2,The paywall for offline downloads is ridiculous at this pric,"The paywall for offline downloads is ridiculous at this price, awful value.",2026-11-27 08:01:00
+sample-app-0071,appstore,com.spotify.music,omar_f,5,"The app is clean, fast and works flawlessly every day.","The app is clean, fast and works flawlessly every day.",2026-11-27 15:22:00
+sample-app-0073,appstore,com.spotify.music,lisa_ray,5,"Love the new recommendations, it keeps finding great songs f","Love the new recommendations, it keeps finding great songs for me!",2026-11-27 20:18:00
+sample-app-0072,appstore,com.spotify.music,sara_m,4,Would be nice if you could add a sleep timer for podcasts.,Would be nice if you could add a sleep timer for podcasts.,2026-11-28 03:33:00
+sample-app-0070,appstore,com.spotify.music,sara_m,5,"The app is clean, fast and works flawlessly every day.","The app is clean, fast and works flawlessly every day.",2026-11-28 03:38:00
+sample-app-0069,appstore,com.spotify.music,mike92,1,"Too many annoying ads between every song now, it's unusable ","Too many annoying ads between every song now, it's unusable and I hate it.",2026-11-28 06:38:00
+sample-play-0117,play,com.spotify.music,lisa_ray,4,I wish there was a way to share playlists with friends easil,I wish there was a way to share playlists with friends easily.,2026-11-28 07:03:00
+sample-play-0118,play,com.spotify.music,sara_m,1,"The app freezes when I try to download songs offline, so fru","The app freezes when I try to download songs offline, so frustrating.",2026-11-28 07:03:00
+sample-play-0120,play,com.spotify.music,nina_p,4,"Really happy, the suggested songs feature is spot on.","Really happy, the suggested songs feature is spot on.",2026-11-28 14:55:00
+sample-csv-0049,csv,com.spotify.music,mia_l,2,The app is so slow and sluggish on my older phone.,The app is so slow and sluggish on my older phone.,2026-11-28 17:51:00
+sample-play-0123,play,com.spotify.music,david_c,5,Sound quality is great and the bass is perfect on my headpho,Sound quality is great and the bass is perfect on my headphones.,2026-11-28 22:49:00
+sample-csv-0048,csv,com.spotify.music,rohit_s,5,"Love the new recommendations, it keeps finding great songs f","Love the new recommendations, it keeps finding great songs for me!",2026-11-28 23:04:00
+sample-app-0074,appstore,com.spotify.music,sara_m,5,Sound quality is great and the bass is perfect on my headpho,Sound quality is great and the bass is perfect on my headphones.,2026-11-28 23:05:00
+sample-play-0122,play,com.spotify.music,jane_smith,1,"The app freezes when I try to download songs offline, so fru","The app freezes when I try to download songs offline, so frustrating.",2026-11-29 00:33:00
+sample-play-0119,play,com.spotify.music,david_c,4,Feature request: please add a dark mode schedule option.,Feature request: please add a dark mode schedule option.,2026-11-29 00:34:00
+sample-play-0121,play,com.spotify.music,alex_r,4,"Really happy, the suggested songs feature is spot on.","Really happy, the suggested songs feature is spot on.",2026-11-29 08:26:00
+sample-app-0075,appstore,com.spotify.music,lisa_ray,2,The app is so slow and sluggish on my older phone.,The app is so slow and sluggish on my older phone.,2026-11-29 14:11:00
+sample-play-0124,play,com.spotify.music,karan_t,5,"Been using premium for a year, playlists sync offline perfec","Been using premium for a year, playlists sync offline perfectly.",2026-11-29 20:12:00
+sample-csv-0050,csv,com.spotify.music,sara_m,3,"Works fine most days, occasionally the shuffle is odd.","Works fine most days, occasionally the shuffle is odd.",2026-11-29 23:22:00
+sample-play-0125,play,com.spotify.music,nina_p,4,I wish there was a way to share playlists with friends easil,I wish there was a way to share playlists with friends easily.,2026-11-30 03:28:00
+sample-app-0076,appstore,com.spotify.music,omar_f,4,Feature request: please add a dark mode schedule option.,Feature request: please add a dark mode schedule option.,2026-11-30 06:28:00
+sample-app-0077,appstore,com.spotify.music,mike92,2,After the update my playlists changed and features were remo,After the update my playlists changed and features were removed.,2026-11-30 07:20:00
+sample-play-0128,play,com.spotify.music,jane_smith,2,Adverts play louder than the music and there are so many ads,"Adverts play louder than the music and there are so many ads, worst experience.",2026-11-30 13:28:00
+sample-play-0126,play,com.spotify.music,alex_r,5,"Love the new recommendations, it keeps finding great songs f","Love the new recommendations, it keeps finding great songs for me!",2026-11-30 14:19:00
+sample-play-0127,play,com.spotify.music,nina_p,4,Would be nice if you could add a sleep timer for podcasts.,Would be nice if you could add a sleep timer for podcasts.,2026-11-30 21:04:00
+sample-app-0078,appstore,com.spotify.music,lisa_ray,5,"Love the new recommendations, it keeps finding great songs f","Love the new recommendations, it keeps finding great songs for me!",2026-12-01 00:29:00
+sample-csv-0051,csv,com.spotify.music,david_c,4,"Great experience, customer support replied within an hour wh","Great experience, customer support replied within an hour when I asked.",2026-12-01 06:41:00
+sample-app-0079,appstore,com.spotify.music,lisa_ray,1,"Since the new update it crashes on login almost every time, ","Since the new update it crashes on login almost every time, terrible.",2026-12-01 17:02:00
+sample-play-0129,play,com.spotify.music,priya.k,4,"Downloads work great offline on flights, never had a problem","Downloads work great offline on flights, never had a problem.",2026-12-01 22:43:00
+sample-play-0130,play,com.spotify.music,jane_smith,2,Adverts play louder than the music and there are so many ads,"Adverts play louder than the music and there are so many ads, worst experience.",2026-12-02 05:43:00
+sample-app-0080,appstore,com.spotify.music,rohit_s,2,Adverts play louder than the music and there are so many ads,"Adverts play louder than the music and there are so many ads, worst experience.",2026-12-02 07:10:00
+sample-csv-0052,csv,com.spotify.music,nina_p,2,It keeps freezing and the playback stops midway through song,"It keeps freezing and the playback stops midway through songs, hate it.",2026-12-02 07:55:00
+sample-app-0081,appstore,com.spotify.music,mia_l,4,"Downloads work great offline on flights, never had a problem","Downloads work great offline on flights, never had a problem.",2026-12-02 14:19:00
+sample-play-0133,play,com.spotify.music,omar_f,3,"It's okay, does the job but nothing special.","It's okay, does the job but nothing special.",2026-12-02 15:32:00
+sample-csv-0053,csv,com.spotify.music,mike92,3,It would be great if you could add folder organisation for d,It would be great if you could add folder organisation for downloads.,2026-12-02 21:41:00
+sample-play-0132,play,com.spotify.music,emma_w,2,Song stops and buffering keeps pausing playback all the time,"Song stops and buffering keeps pausing playback all the time, annoying.",2026-12-02 23:19:00
+sample-csv-0054,csv,com.spotify.music,mike92,1,"Crashes constantly on my phone, update broke everything, wor","Crashes constantly on my phone, update broke everything, worst bug ever.",2026-12-03 03:12:00
+sample-play-0131,play,com.spotify.music,david_c,3,It would be great if you could add folder organisation for d,It would be great if you could add folder organisation for downloads.,2026-12-03 04:05:00
+sample-play-0135,play,com.spotify.music,sara_m,4,"Great experience, customer support replied within an hour wh","Great experience, customer support replied within an hour when I asked.",2026-12-03 19:28:00
+sample-app-0084,appstore,com.spotify.music,david_c,4,I wish there was a way to share playlists with friends easil,I wish there was a way to share playlists with friends easily.,2026-12-03 20:03:00
+sample-app-0082,appstore,com.spotify.music,emma_w,3,"Works fine most days, occasionally the shuffle is odd.","Works fine most days, occasionally the shuffle is odd.",2026-12-03 21:51:00
+sample-play-0136,play,com.spotify.music,karan_t,2,Battery drains so fast with this app running in the backgrou,Battery drains so fast with this app running in the background.,2026-12-04 04:26:00
+sample-app-0083,appstore,com.spotify.music,karan_t,2,Adverts play louder than the music and there are so many ads,"Adverts play louder than the music and there are so many ads, worst experience.",2026-12-04 06:28:00
+sample-csv-0055,csv,com.spotify.music,mike92,5,"Been using premium for a year, playlists sync offline perfec","Been using premium for a year, playlists sync offline perfectly.",2026-12-04 07:08:00
+sample-play-0134,play,com.spotify.music,alex_r,2,The app is so slow and sluggish on my older phone.,The app is so slow and sluggish on my older phone.,2026-12-04 07:51:00
+sample-play-0139,play,com.spotify.music,karan_t,2,After the update my playlists changed and features were remo,After the update my playlists changed and features were removed.,2026-12-04 12:20:00
+sample-csv-0056,csv,com.spotify.music,alex_r,2,Adverts play louder than the music and there are so many ads,"Adverts play louder than the music and there are so many ads, worst experience.",2026-12-04 19:52:00
+sample-play-0138,play,com.spotify.music,priya.k,1,Charged twice for my subscription and support never responde,"Charged twice for my subscription and support never responded, terrible billing.",2026-12-05 00:32:00
+sample-play-0137,play,com.spotify.music,priya.k,1,Charged twice for my subscription and support never responde,"Charged twice for my subscription and support never responded, terrible billing.",2026-12-05 02:57:00
+sample-app-0085,appstore,com.spotify.music,karan_t,2,It keeps freezing and the playback stops midway through song,"It keeps freezing and the playback stops midway through songs, hate it.",2026-12-05 04:54:00
+sample-play-0141,play,com.spotify.music,priya.k,1,Support never responded to my refund request.,Support never responded to my refund request.,2026-12-05 16:35:00
+sample-app-0087,appstore,com.spotify.music,rohit_s,2,Song stops and buffering keeps pausing playback all the time,"Song stops and buffering keeps pausing playback all the time, annoying.",2026-12-05 19:19:00
+sample-play-0140,play,com.spotify.music,karan_t,3,"Works fine most days, occasionally the shuffle is odd.","Works fine most days, occasionally the shuffle is odd.",2026-12-05 21:58:00
+sample-app-0086,appstore,com.spotify.music,alex_r,2,It keeps freezing and the playback stops midway through song,"It keeps freezing and the playback stops midway through songs, hate it.",2026-12-06 02:39:00
+sample-app-0088,appstore,com.spotify.music,nina_p,1,"Since the new update it crashes on login almost every time, ","Since the new update it crashes on login almost every time, terrible.",2026-12-06 07:29:00
+sample-app-0089,appstore,com.spotify.music,john.doe,5,"Been using premium for a year, playlists sync offline perfec","Been using premium for a year, playlists sync offline perfectly.",2026-12-06 08:32:00
+sample-csv-0057,csv,com.spotify.music,john.doe,2,Adverts play louder than the music and there are so many ads,"Adverts play louder than the music and there are so many ads, worst experience.",2026-12-06 13:40:00
+sample-app-0092,appstore,com.spotify.music,mike92,4,"Downloads work great offline on flights, never had a problem","Downloads work great offline on flights, never had a problem.",2026-12-06 15:49:00
+sample-play-0142,play,com.spotify.music,omar_f,5,"Been using premium for a year, playlists sync offline perfec","Been using premium for a year, playlists sync offline perfectly.",2026-12-06 23:15:00
+sample-app-0091,appstore,com.spotify.music,jane_smith,2,Song stops and buffering keeps pausing playback all the time,"Song stops and buffering keeps pausing playback all the time, annoying.",2026-12-06 23:50:00
+sample-play-0144,play,com.spotify.music,karan_t,1,The app crashes every time I open a playlist since the updat,"The app crashes every time I open a playlist since the update, terrible and frustrating.",2026-12-07 02:02:00
+sample-app-0093,appstore,com.spotify.music,karan_t,2,"Premium is too expensive for students, ridiculous price went","Premium is too expensive for students, ridiculous price went up again.",2026-12-07 02:44:00
+sample-app-0090,appstore,com.spotify.music,rohit_s,1,The app crashes every time I open a playlist since the updat,"The app crashes every time I open a playlist since the update, terrible and frustrating.",2026-12-07 04:23:00
+sample-play-0143,play,com.spotify.music,mia_l,3,"Works fine most days, occasionally the shuffle is odd.","Works fine most days, occasionally the shuffle is odd.",2026-12-07 05:21:00
+sample-play-0145,play,com.spotify.music,priya.k,4,I wish there was a way to share playlists with friends easil,I wish there was a way to share playlists with friends easily.,2026-12-07 13:55:00
+sample-app-0096,appstore,com.spotify.music,nina_p,1,Charged twice for my subscription and support never responde,"Charged twice for my subscription and support never responded, terrible billing.",2026-12-07 14:46:00
+sample-play-0146,play,com.spotify.music,karan_t,4,I wish there was a way to share playlists with friends easil,I wish there was a way to share playlists with friends easily.,2026-12-07 17:31:00
+sample-app-0094,appstore,com.spotify.music,john.doe,3,"Works fine most days, occasionally the shuffle is odd.","Works fine most days, occasionally the shuffle is odd.",2026-12-07 20:02:00
+sample-csv-0058,csv,com.spotify.music,mia_l,2,"Playback stutters and tracks skip by themselves, very buggy ","Playback stutters and tracks skip by themselves, very buggy and broken.",2026-12-07 22:59:00
+sample-app-0095,appstore,com.spotify.music,rohit_s,1,Charged twice for my subscription and support never responde,"Charged twice for my subscription and support never responded, terrible billing.",2026-12-08 01:56:00
+sample-csv-0059,csv,com.spotify.music,emma_w,3,It would be great if you could add folder organisation for d,It would be great if you could add folder organisation for downloads.,2026-12-08 13:04:00
+sample-app-0098,appstore,com.spotify.music,alex_r,1,"Since the new update it crashes on login almost every time, ","Since the new update it crashes on login almost every time, terrible.",2026-12-08 17:01:00
+sample-play-0149,play,com.spotify.music,rohit_s,4,I wish there was a way to share playlists with friends easil,I wish there was a way to share playlists with friends easily.,2026-12-08 19:49:00
+sample-app-0097,appstore,com.spotify.music,john.doe,1,"The app freezes when I try to download songs offline, so fru","The app freezes when I try to download songs offline, so frustrating.",2026-12-08 22:06:00
+sample-play-0148,play,com.spotify.music,omar_f,2,The new interface is confusing and hard to navigate.,The new interface is confusing and hard to navigate.,2026-12-08 23:39:00
+sample-play-0147,play,com.spotify.music,lisa_ray,4,I wish there was a way to share playlists with friends easil,I wish there was a way to share playlists with friends easily.,2026-12-09 01:10:00
+sample-csv-0060,csv,com.spotify.music,david_c,2,"Playback stutters and tracks skip by themselves, very buggy ","Playback stutters and tracks skip by themselves, very buggy and broken.",2026-12-09 12:47:00
+sample-play-0151,play,com.spotify.music,john.doe,2,The paywall for offline downloads is ridiculous at this pric,"The paywall for offline downloads is ridiculous at this price, awful value.",2026-12-09 20:45:00
+sample-play-0150,play,com.spotify.music,sara_m,1,"The app freezes when I try to download songs offline, so fru","The app freezes when I try to download songs offline, so frustrating.",2026-12-09 23:25:00
+sample-app-0099,appstore,com.spotify.music,nina_p,1,"Too many annoying ads between every song now, it's unusable ","Too many annoying ads between every song now, it's unusable and I hate it.",2026-12-10 02:23:00
+sample-app-0100,appstore,com.spotify.music,lisa_ray,2,It keeps freezing and the playback stops midway through song,"It keeps freezing and the playback stops midway through songs, hate it.",2026-12-10 03:12:00
+sample-csv-0063,csv,com.spotify.music,jane_smith,1,"Commercials every two songs, I hate all these annoying ads.","Commercials every two songs, I hate all these annoying ads.",2026-12-10 14:19:00
+sample-play-0152,play,com.spotify.music,mia_l,5,"The app is clean, fast and works flawlessly every day.","The app is clean, fast and works flawlessly every day.",2026-12-10 14:35:00
+sample-csv-0062,csv,com.spotify.music,emma_w,3,"It's okay, does the job but nothing special.","It's okay, does the job but nothing special.",2026-12-10 16:15:00
+sample-app-0101,appstore,com.spotify.music,nina_p,3,"Works fine most days, occasionally the shuffle is odd.","Works fine most days, occasionally the shuffle is odd.",2026-12-10 23:29:00
+sample-csv-0061,csv,com.spotify.music,omar_f,3,"Decent app, battery use could be better but acceptable.","Decent app, battery use could be better but acceptable.",2026-12-11 02:05:00
+sample-play-0153,play,com.spotify.music,priya.k,3,"Works fine most days, occasionally the shuffle is odd.","Works fine most days, occasionally the shuffle is odd.",2026-12-11 08:11:00
+sample-app-0104,appstore,com.spotify.music,john.doe,1,"Crashes constantly on my phone, update broke everything, wor","Crashes constantly on my phone, update broke everything, worst bug ever.",2026-12-11 13:53:00
+sample-csv-0065,csv,com.spotify.music,mike92,1,"The app freezes when I try to download songs offline, so fru","The app freezes when I try to download songs offline, so frustrating.",2026-12-11 14:16:00
+sample-csv-0066,csv,com.spotify.music,nina_p,3,Can you add an equalizer preset for podcasts? Would love tha,Can you add an equalizer preset for podcasts? Would love that.,2026-12-11 16:10:00
+sample-play-0154,play,com.spotify.music,david_c,4,I wish there was a way to share playlists with friends easil,I wish there was a way to share playlists with friends easily.,2026-12-11 22:59:00
+sample-app-0102,appstore,com.spotify.music,emma_w,5,"Been using premium for a year, playlists sync offline perfec","Been using premium for a year, playlists sync offline perfectly.",2026-12-12 01:52:00
+sample-app-0103,appstore,com.spotify.music,mike92,4,I wish there was a way to share playlists with friends easil,I wish there was a way to share playlists with friends easily.,2026-12-12 02:29:00
+sample-csv-0064,csv,com.spotify.music,rohit_s,5,"Been using premium for a year, playlists sync offline perfec","Been using premium for a year, playlists sync offline perfectly.",2026-12-12 05:40:00
+sample-app-0105,appstore,com.spotify.music,nina_p,1,"Crashes constantly on my phone, update broke everything, wor","Crashes constantly on my phone, update broke everything, worst bug ever.",2026-12-12 07:34:00
+sample-play-0156,play,com.spotify.music,lisa_ray,1,Charged twice for my subscription and support never responde,"Charged twice for my subscription and support never responded, terrible billing.",2026-12-12 13:10:00
+sample-csv-0069,csv,com.spotify.music,david_c,1,"It crashed three times today while playing music, awful expe","It crashed three times today while playing music, awful experience.",2026-12-12 23:25:00
+sample-csv-0068,csv,com.spotify.music,john.doe,3,"Pretty good overall, login was slow once this week.","Pretty good overall, login was slow once this week.",2026-12-13 03:15:00
+sample-csv-0067,csv,com.spotify.music,priya.k,3,"It's okay, does the job but nothing special.","It's okay, does the job but nothing special.",2026-12-13 06:02:00
+sample-play-0157,play,com.spotify.music,jane_smith,1,"It crashed three times today while playing music, awful expe","It crashed three times today while playing music, awful experience.",2026-12-13 07:09:00
+sample-app-0106,appstore,com.spotify.music,omar_f,1,"The app freezes when I try to download songs offline, so fru","The app freezes when I try to download songs offline, so frustrating.",2026-12-13 07:40:00
+sample-play-0155,play,com.spotify.music,karan_t,4,"Discovery is amazing, I found so many new artists this week.","Discovery is amazing, I found so many new artists this week.",2026-12-13 08:49:00
+sample-csv-0070,csv,com.spotify.music,sara_m,1,"It crashed three times today while playing music, awful expe","It crashed three times today while playing music, awful experience.",2026-12-13 17:52:00
+sample-play-0159,play,com.spotify.music,sara_m,1,Support never responded to my refund request.,Support never responded to my refund request.,2026-12-13 21:24:00
+sample-play-0160,play,com.spotify.music,sara_m,2,"Premium is too expensive for students, ridiculous price went","Premium is too expensive for students, ridiculous price went up again.",2026-12-14 00:32:00
+sample-play-0158,play,com.spotify.music,mike92,2,Song stops and buffering keeps pausing playback all the time,"Song stops and buffering keeps pausing playback all the time, annoying.",2026-12-14 02:07:00
+sample-app-0107,appstore,com.spotify.music,lisa_ray,2,Adverts play louder than the music and there are so many ads,"Adverts play louder than the music and there are so many ads, worst experience.",2026-12-14 03:32:00
+sample-app-0108,appstore,com.spotify.music,jane_smith,1,"The app freezes when I try to download songs offline, so fru","The app freezes when I try to download songs offline, so frustrating.",2026-12-14 15:27:00
+sample-csv-0072,csv,com.spotify.music,david_c,4,"Really happy, the suggested songs feature is spot on.","Really happy, the suggested songs feature is spot on.",2026-12-14 16:12:00
+sample-play-0161,play,com.spotify.music,john.doe,4,"Great experience, customer support replied within an hour wh","Great experience, customer support replied within an hour when I asked.",2026-12-14 21:31:00
+sample-app-0109,appstore,com.spotify.music,david_c,2,"Playback stutters and tracks skip by themselves, very buggy ","Playback stutters and tracks skip by themselves, very buggy and broken.",2026-12-14 23:35:00
+sample-play-0162,play,com.spotify.music,nina_p,1,The app crashes every time I open a playlist since the updat,"The app crashes every time I open a playlist since the update, terrible and frustrating.",2026-12-15 00:23:00
+sample-csv-0071,csv,com.spotify.music,david_c,3,"Decent app, battery use could be better but acceptable.","Decent app, battery use could be better but acceptable.",2026-12-15 00:23:00
+sample-play-0163,play,com.spotify.music,mike92,3,"It's okay, does the job but nothing special.","It's okay, does the job but nothing special.",2026-12-15 05:17:00
