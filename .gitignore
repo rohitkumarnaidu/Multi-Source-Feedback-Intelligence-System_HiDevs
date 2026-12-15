@@ -1,10 +1,54 @@
 # Python
 __pycache__/
 *.py[cod]
+*$py.class
+.Python
 venv/
+.venv/
 env/
-.DS_Store
-node_modules/
+ENV/
+.pytest_cache/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Packaging / coverage / build output
+dist/
+build/
+*.egg-info/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Editors & OS junk
 .idea/
 .vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+node_modules/
 *.log
+
+# Secrets & local environment (keep .env.example tracked as the template)
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# App data & generated outputs
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+weekly_report.pdf
+
+# Browser-test artifacts
+test-results/
+playwright-report/
