@@ -1,0 +1,12 @@
+.git
+.gitignore
+.env
+feedback.db
+*.db
+__pycache__
+*.py[cod]
+.pytest_cache
+.coverage
+htmlcov
+venv
+.env.example
