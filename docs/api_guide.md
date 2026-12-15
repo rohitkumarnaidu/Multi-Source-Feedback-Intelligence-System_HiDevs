@@ -20,6 +20,30 @@ raw OpenAPI schema at `/openapi.json`. No authentication in the MVP (internal to
 
 Dates are ISO-8601 (`2026-12-01T00:00:00Z`). `sentiment` ∈ `positive|neutral|negative`.
 Errors return FastAPI-standard bodies, e.g. `{"detail": "CSV must contain a text…"}` with HTTP 422.
+On a brand-new database the API creates its tables automatically (verified in a fresh Docker container).
+
+## Request flow
+
+```mermaid
+sequenceDiagram
+    participant C as API client
+    participant API as FastAPI
+    participant ING as ingestion / analysis services
+    participant DB as Database
+    participant REP as PDF report
+
+    C->>API: POST /ingest/sample-data (or /ingest/play, /ingest/appstore, /ingest/csv)
+    API->>ING: fetch + normalise records
+    ING->>DB: insert unseen feedback (dedupe), log ingestion_run
+    ING->>DB: attach VADER sentiment + issue links
+    API-->>C: {status, fetched, inserted, skipped}
+    C->>API: GET /feedbacks / /stats/summary / /trends / /issues
+    API->>DB: filtered aggregates via stats_service
+    API-->>C: JSON (label + confidence included per review)
+    C->>API: GET /reports/weekly?days=7
+    API->>REP: build PDF from same stats_service numbers
+    REP-->>C: application/pdf (attachment)
+```
 
 ## Examples
 ```sh
@@ -37,8 +61,9 @@ curl "localhost:8000/reports/weekly?days=7" -o weekly_report.pdf
 ## Response example — `GET /issues`
 ```json
 [{"name": "Crashes & bugs", "category": "bug", "count": 34, "negative_count": 34,
-  "positive_count": 0, "avg_sentiment": -0.62, "avg_rating": 1.4, "neg_ratio": 1.0,
-  "priority_score": 108.99, "priority": "Critical", "examples": ["…"]}]
+  "positive_count": 0, "avg_sentiment": -0.6028, "avg_rating": 1.12, "neg_ratio": 1.0,
+  "priority_score": 108.99, "priority": "Critical",
+  "examples": ["The app freezes when I try to download songs offline, so frustrating."]}]
 ```
 
 ## Notes for integrators

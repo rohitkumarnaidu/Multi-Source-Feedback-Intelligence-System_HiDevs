@@ -5,6 +5,25 @@ Google Play fetching uses the keyless `google-play-scraper`, the App Store
 uses Apple's public RSS feed, and CSV import is a local file. The demo app is
 the public **Spotify** app — change ids in `.env` to monitor any other app.
 
+## Setup at a glance
+
+```mermaid
+flowchart TD
+    A[Clone repo] --> B{Local or Docker?}
+    B -->|Local| C[venv + pip install -r requirements.txt]
+    B -->|Docker| D[docker compose up --build]
+    C --> E{Sample or live data?}
+    D --> E
+    E -->|Sample offline| F[python scripts/generate_sample_data.py<br/>python scripts/ingest.py --use-sample-data]
+    E -->|Live public app| G[python scripts/ingest.py --source all --count 200]
+    F --> H[streamlit run app.py :8501]
+    G --> H
+    H --> I{Need the API too?}
+    I -->|Yes| J[uvicorn src.api.main:app :8000<br/>Swagger at /docs]
+    I -->|No| K[Done — dashboard only]
+    J --> K
+```
+
 ## Option A — Local (Python 3.11+)
 ```sh
 git clone <this-repo> && cd Multi-Source-Feedback-Intelligence-System_HiDevs

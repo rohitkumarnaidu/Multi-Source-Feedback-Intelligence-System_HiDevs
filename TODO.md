@@ -4,6 +4,7 @@
 > Rule: finish a phase's "✅ Check" line before moving on. Assign an owner per phase in kickoff.
 
 **Status (2026-12-14): Phases 0–9 ✅ done & verified** (40 tests, 95% coverage, live Play+App Store fetch verified, Alembic migration verified, Streamlit serves HTTP 200, Docker build + container smoke/E2E verified). Phase 10 remaining: **actual video recording** by the team using `docs/video_walkthrough.md`. Decisions: public app = Spotify, sentiment = VADER, DB = SQLite, sequential single-dev phases, actual recording.
+**Update (2026-12-15):** dashboard redesigned twice from user feedback — editorial weekly-briefing UI, then a full colour-token pass on components/charts/metrics (screenshot-verified via headless Chromium); `.gitignore` hardened after repo scan; documentation updated with Mermaid diagrams (architecture, sequence, ER, deployment, setup, API flow, weekly routine, case-study chart, video timeline) and stale UI descriptions fixed. All changes committed and pushed (12 logical commits on `main`).
 
 ---
 

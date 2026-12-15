@@ -3,6 +3,21 @@
 Target: **< 2 hours/week** of operations. The weekly routine is two commands.
 
 ## Weekly routine (5 minutes)
+
+```mermaid
+flowchart TD
+    A[Ingest fresh reviews<br/>scripts/ingest.py --source all] --> B{ingestion_run<br/>status ok?}
+    B -->|failed| C[Check logs / troubleshooting below<br/>other sources still worked]
+    C --> A
+    B -->|ok or partial| D[Open dashboard<br/>read headline + section 03 issues]
+    D --> E[Generate weekly PDF<br/>scripts/make_report.py]
+    E --> F[Back up feedback.db]
+    F --> G{Code changed?}
+    G -->|Yes| H[pytest -q<br/>40 tests, offline]
+    G -->|No| I[Done this week]
+    H --> I
+```
+
 ```sh
 python scripts/ingest.py --source all            # fresh Play + App Store reviews (idempotent)
 python scripts/make_report.py --output weekly_report.pdf   # stakeholder PDF

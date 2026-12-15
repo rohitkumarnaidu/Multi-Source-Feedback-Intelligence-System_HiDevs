@@ -21,9 +21,10 @@ pip install -r requirements.txt
 python scripts/ingest.py --use-sample-data     # 344 sample reviews -> SQLite -> VADER analysis
 streamlit run app.py                            # http://localhost:8501  (click "Load sample data" if your DB is empty, or just open after ingest)
 ```
-In the dashboard: read the KPI row (30-second answer), try the sidebar
-filters (date range / source / sentiment / rating / search), expand the
-🔴 **Crashes & bugs** critical issue, then **Generate weekly PDF report**.
+In the dashboard (editorial weekly-briefing layout): read the headline +
+KPI strip (30-second answer), try the sidebar filters (`7d`/`30d`/`All`
+presets, source, sentiment, rating, search), check the ranked issues table
+(**■ CRITICAL — Crashes & bugs** first), then **Generate weekly PDF report**.
 
 ## Live data
 ```sh
@@ -56,14 +57,24 @@ alembic upgrade head                                # create schema via migratio
 ```
 
 ## How it works
+
+```mermaid
+flowchart LR
+    SRC[Play Store · App Store RSS · CSV] --> F[Fetchers<br/>normalise · retry x3]
+    F --> ING[Ingestion<br/>dedupe · run log]
+    ING --> DB[(SQLite feedback.db<br/>Postgres-ready)]
+    DB --> ANA[Analysis<br/>VADER sentiment + confidence<br/>keyword issues]
+    ANA --> DB
+    DB --> STATS[stats_service<br/>single source of truth]
+    STATS --> DASH[Streamlit dashboard<br/>weekly briefing]
+    STATS --> API[FastAPI /docs]
+    STATS --> PDF[Weekly PDF report]
+    DASH --> PDF
 ```
-Play / App Store RSS / CSV ──► fetchers (normalise, retry×3)
-                           ──► ingestion (dedupe, run log) ──► SQLite (`feedback.db`)
-                           ──► analysis (VADER sentiment+confidence, keyword issues)
-                           ──► stats_service ──► Streamlit dashboard
-                                             ──► FastAPI (/docs)
-                                             ──► Weekly PDF (ReportLab + matplotlib)
-```
+
+Full diagrams (sequence, ER schema, deployment, design system):
+[`docs/architecture.md`](docs/architecture.md).
+
 Priority score: `negative_count × (1 + neg_ratio) × (1 + max(0, −avg_sentiment))`.
 **Critical** = ≥5 reviews, ≥60% negative, negative average sentiment.
 
