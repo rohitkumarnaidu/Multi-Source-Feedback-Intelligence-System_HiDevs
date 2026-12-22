@@ -105,6 +105,17 @@ def test_api_fresh_db_without_premade_tables(tmp_path):
     assert resp.json()["feedback_count"] == 0
 
 
+def test_api_feedback_detail_and_404(session_factory, seeded_session):
+    client = TestClient(create_app(session_factory=session_factory))
+    rows = client.get("/feedbacks", params={"limit": 1}).json()
+    assert rows, "seeded_session should have feedback rows"
+    detail = client.get(f"/feedbacks/{rows[0]['id']}")
+    assert detail.status_code == 200
+    assert detail.json()["id"] == rows[0]["id"]
+    assert detail.json()["confidence"] is not None
+    assert client.get("/feedbacks/999999").status_code == 404
+
+
 def test_api_top_issue_404_when_empty(session_factory):
     client = TestClient(create_app(session_factory=session_factory))
     assert client.get("/issues/top").status_code == 404

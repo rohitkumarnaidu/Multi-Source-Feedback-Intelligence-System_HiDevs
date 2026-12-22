@@ -1,0 +1,43 @@
+{
+  "name": "Feedback Intelligence (Python 3.11)",
+  "image": "mcr.microsoft.com/devcontainers/base:bookworm",
+  "features": {
+    "ghcr.io/devcontainers/features/python:1": {
+      "version": "3.11",
+      "installTools": true,
+      "toolsToInstall": []
+    },
+    "ghcr.io/devcontainers/features/git:1": {}
+  },
+  "forwardPorts": [8501, 8000],
+  "portsAttributes": {
+    "8501": {
+      "label": "Streamlit dashboard",
+      "description": "Streamlit weekly-briefing dashboard",
+      "defaultPort": 8501,
+      "onAutoForward": "openBrowser"
+    },
+    "8000": {
+      "label": "FastAPI / Swagger",
+      "description": "FastAPI service — Swagger UI at /docs",
+      "defaultPort": 8000
+    }
+  },
+  "postCreateCommand": "python3 -m pip install --upgrade pip && python3 -m pip install -r requirements.txt",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-python.vscode-pylance"
+      ],
+      "settings": {
+        "python.defaultInterpreterPath": "/usr/local/bin/python3",
+        "editor.formatOnSave": false
+      }
+    }
+  },
+  "remoteEnv": {
+    "DATABASE_URL": "sqlite:///./feedback.db",
+    "LOG_LEVEL": "INFO"
+  }
+}

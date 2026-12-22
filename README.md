@@ -14,6 +14,26 @@ change two ids in `.env` to monitor any other app.
 > [User manual](docs/user_manual.md) · [API guide](docs/api_guide.md) ·
 > [Maintenance & troubleshooting](docs/maintenance.md) · [Case study](docs/case_study.md) ·
 > [Video walkthrough script](docs/video_walkthrough.md)
+>
+> **Status (2026-12-22):** Phases 0–9 done & verified (41 tests, ~95% coverage,
+> live Play + App Store fetch verified). Only required item left: record the
+> Phase 10 video walkthrough — see [`TODO.md`](TODO.md).
+> Needs **Python 3.11+** (3.11 in Docker/Codespaces, also verified on 3.14).
+
+## GitHub Codespaces — zero-install (recommended for reviewers)
+This repo ships [`.devcontainer/devcontainer.json`](.devcontainer/devcontainer.json):
+open the repo on GitHub → **Code → Codespaces → Create codespace** (or
+`.github.dev`). Python 3.11 + VS Code Python extensions are provisioned and
+`pip install -r requirements.txt` runs automatically on create; ports
+**8501** (dashboard) and **8000** (API) are forwarded — open them from the
+**Ports** tab, not `localhost`. Then:
+```sh
+python scripts/ingest.py --use-sample-data   # offline demo, 344 reviews
+streamlit run app.py                         # forwarded :8501 URL -> dashboard
+uvicorn src.api.main:app --port 8000         # optional: :8000/docs Swagger
+```
+No secrets/keys needed. Full notes (rebuild caveat, DB volatility):
+[`docs/installation.md` — Option C](docs/installation.md#option-c--github-codespaces-no-install).
 
 ## Quickstart — offline demo (2 minutes, no network)
 ```sh
@@ -40,6 +60,7 @@ never duplicates reviews.
 ```sh
 uvicorn src.api.main:app --port 8000     # Swagger UI: http://localhost:8000/docs
 curl -X POST localhost:8000/ingest/sample-data
+curl localhost:8000/feedbacks/1
 curl "localhost:8000/issues?limit=3"
 curl "localhost:8000/reports/weekly?days=7" -o weekly_report.pdf
 ```
@@ -51,7 +72,7 @@ docker compose up --build   # dashboard :8501, API :8000
 
 ## Tests
 ```sh
-python -m pytest tests -q                          # 40 tests, offline (fixtures, no network)
+python -m pytest tests -q                          # 41 tests, offline (fixtures, no network)
 python -m pytest tests -q --cov=src --cov-report=term-missing   # ~95% coverage of src/
 alembic upgrade head                                # create schema via migrations
 ```

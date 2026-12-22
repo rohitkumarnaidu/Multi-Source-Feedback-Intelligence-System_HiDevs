@@ -1,7 +1,10 @@
 # Multi-Source Feedback Intelligence System — Requirements
 
-> Status: Draft v1 — for team review before Build phase
-> Repo today: only stub `README.md` + empty `requirements.txt`. Everything below is to be built.
+> Status: **Implemented** (Phases 0–9 done & verified 2026-12-22: 41 tests,
+> ~95% coverage, live Play + App Store fetch verified; Phase 10 video recording
+> still pending — see `TODO.md`).
+> Repo today: full system — fetchers, VADER analysis, stats service, Streamlit
+> dashboard, FastAPI/OpenAPI, weekly PDF, Docker, Alembic, sample data (344 rows).
 
 ---
 
@@ -197,7 +200,7 @@ Streamlit; dashboard & PDF both read from `services/` — one source of truth.
 ### Code
 - [x] Complete source code + README quickstart
 - [x] Docker configuration (Dockerfile + compose, one-command run)
-- [x] API docs (FastAPI `/docs` OpenAPI/Swagger, + `docs/api.md` with examples)
+- [x] API docs (FastAPI `/docs` OpenAPI/Swagger, + `docs/api_guide.md` with examples)
 - [x] DB schema + Alembic migration scripts
 - [x] Test suite, **>80% coverage** on core modules (`pytest --cov=src`)
 - [x] `.env.example`, pinned `requirements.txt`
@@ -251,3 +254,4 @@ section — do not let these block MVP.
 3. DB: **SQLite** default (`DATABASE_URL` env allows Postgres later, no code change).
 4. Execution order: **one developer, phases sequentially** (TODO Phases 0→10 in order).
 5. Video walkthrough: **actual recording** — script + shot list in `docs/video_walkthrough.md`; team records it in Phase 10.
+6. Dev environment: **GitHub Codespaces via `.devcontainer/devcontainer.json`** (Python 3.11, deps auto-installed on create, ports 8501/8000 forwarded) — in addition to local + Docker. See `docs/installation.md` Option C.

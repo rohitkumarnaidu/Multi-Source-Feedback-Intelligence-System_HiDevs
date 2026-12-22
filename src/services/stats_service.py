@@ -34,6 +34,12 @@ def list_feedbacks(session: Session, *, start=None, end=None, source=None, senti
     return [fb.to_dict() for fb in session.scalars(stmt).unique().all()]
 
 
+def get_feedback(session: Session, feedback_id: int) -> dict | None:
+    """Single feedback by id (with sentiment/confidence), or None if missing."""
+    fb = session.get(Feedback, feedback_id)
+    return fb.to_dict() if fb is not None else None
+
+
 def _item_dicts(session: Session, **filters) -> list[dict]:
     rows = list_feedbacks(session, limit=100_000, **filters)
     return [{"created_at": r["created_at"], "label": r["sentiment"], "score": r["sentiment_score"],

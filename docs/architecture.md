@@ -140,6 +140,12 @@ flowchart TB
 Local (non-Docker) runs use the same two processes against a local
 `feedback.db`; Alembic manages schema changes for both.
 
+**GitHub Codespaces** runs the same two processes inside
+`.devcontainer/devcontainer.json` (Python 3.11, `pip install -r requirements.txt`
+on create, ports 8501/8000 forwarded) — see
+[Installation — Option C](installation.md#option-c--github-codespaces-no-install).
+Without that file GitHub falls back to its generic multi-language image.
+
 ## Module responsibilities
 | Module | Responsibility | Must not know about |
 |---|---|---|

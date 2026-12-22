@@ -8,6 +8,7 @@ keeps it to ~4–5 minutes. Record with OBS/Loom/etc. at 1080p, zoom 125%.
 - [ ] Terminal ready: `streamlit run app.py` already running, browser at `localhost:8501`
 - [ ] Second terminal/tab: API Swagger at `localhost:8000/docs` (`uvicorn src.api.main:app`)
 - [ ] A generated `weekly_report.pdf` open in a PDF viewer as the finale
+- [ ] *Easiest setup:* record inside a fresh GitHub Codespace (`.devcontainer/` auto-installs deps; use the forwarded 8501/8000 URLs from the Ports tab instead of `localhost`)
 - [ ] Close notifications; test microphone (or record silent + voice-over later)
 
 ## Shot list (say ≈ this script)
@@ -25,7 +26,7 @@ timeline
     section Deliverables
         PDF at 3-20 : generate, download, flip pages
         API at 3-55 : Swagger issues-top live
-        Code and tests at 4-20 : modules, pytest 40 passed
+        Code and tests at 4-20 : modules, pytest 41 passed
         Closing at 4-50 : docs and case study links
 ```
 
@@ -39,7 +40,7 @@ timeline
 | 2:50 | Feedback explorer (04) | Search “ads”. Show per-review sentiment + confidence progress bars. |
 | 3:20 | PDF button (05) → download → open PDF | “Same numbers, stakeholder-ready: exec summary, charts, top issues.” Flip through pages. |
 | 3:55 | Swagger `/docs` | Show `/issues/top` and `/trends` responding live. Mention OpenAPI deliverable. |
-| 4:20 | Code tour (60 s) | `src/fetchers`, `src/analysis`, `src/reporting` — “fetching, analysis and reporting are separate modules.” Mention tests: run `pytest -q` (40 passed, ~95% coverage). |
+| 4:20 | Code tour (60 s) | `src/fetchers`, `src/analysis`, `src/reporting` — “fetching, analysis and reporting are separate modules.” Mention tests: run `pytest -q` (41 passed, ~95% coverage). |
 | 4:50 | Closing | “Live demo needs no keys: Play + App Store fetched for Spotify in testing.” Link docs (`docs/user_manual.md`, `docs/case_study.md`). |
 
 ## After recording

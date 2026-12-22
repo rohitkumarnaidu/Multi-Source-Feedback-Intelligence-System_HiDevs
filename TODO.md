@@ -3,8 +3,19 @@
 > Tick boxes as you go. **P0 = blocks evaluation criteria · P1 = deliverable · P2 = polish · ★ = Bonus.**
 > Rule: finish a phase's "✅ Check" line before moving on. Assign an owner per phase in kickoff.
 
-**Status (2026-12-14): Phases 0–9 ✅ done & verified** (40 tests, 95% coverage, live Play+App Store fetch verified, Alembic migration verified, Streamlit serves HTTP 200, Docker build + container smoke/E2E verified). Phase 10 remaining: **actual video recording** by the team using `docs/video_walkthrough.md`. Decisions: public app = Spotify, sentiment = VADER, DB = SQLite, sequential single-dev phases, actual recording.
+**Status (2026-12-14): Phases 0–9 ✅ done & verified** (40 tests at the time, 95% coverage, live Play+App Store fetch verified, Alembic migration verified, Streamlit serves HTTP 200, Docker build + container smoke/E2E verified). Phase 10 remaining: **actual video recording** by the team using `docs/video_walkthrough.md`. Decisions: public app = Spotify, sentiment = VADER, DB = SQLite, sequential single-dev phases, actual recording.
 **Update (2026-12-15):** dashboard redesigned twice from user feedback — editorial weekly-briefing UI, then a full colour-token pass on components/charts/metrics (screenshot-verified via headless Chromium); `.gitignore` hardened after repo scan; documentation updated with Mermaid diagrams (architecture, sequence, ER, deployment, setup, API flow, weekly routine, case-study chart, video timeline) and stale UI descriptions fixed. All changes committed and pushed (12 logical commits on `main`).
+**Update (2026-12-22):** docs refresh + Codespaces support — added `.devcontainer/devcontainer.json` (Python 3.11, auto `pip install -r requirements.txt`, ports 8501/8000 forwarded; before this the repo had **no** Codespaces config and fell back to GitHub's generic multi-language image); implemented the documented-but-missing `GET /feedbacks/{id}` (404 when absent, +test → **41 tests**); fixed stale `requirements.md` header, `docs/api.md`→`api_guide.md` rename, missing `PLAY_LANG`/`PLAY_COUNTRY` in the env table; added Codespaces sections to README/installation/architecture/maintenance/user-manual. **Still open below.**
+
+## ⏳ Remaining / next actions (2026-12-22)
+- [ ] **P1 — Record the Phase 10 video walkthrough** (`docs/video_walkthrough.md`); link the file in README at submission. *Only required deliverable left.*
+- [ ] **P1 — Verify Codespaces end-to-end on a fresh Codespace** from updated `main` (or Rebuild Container on an old one): deps auto-install, open forwarded 8501/8000, ingest sample data. Pre-existing Codespaces do **not** auto-adopt `.devcontainer/`.
+- [ ] Optional (repo owner, GitHub Settings → Codespaces): enable **Prebuilds** for faster Codespace starts — settings-only, not code.
+- [ ] Optional P2 — Add CI (`.github/workflows/pytest.yml`): repo currently has no `.github/` at all, so nothing runs tests on push/PR yet.
+- [ ] Optional P2 — Add a `LICENSE` file (none in repo) before any public submission/release.
+- [ ] Optional P2 — Pin exact dependency versions / add a lockfile: `requirements.txt` uses `>=` ranges, so installs are not byte-reproducible.
+- [ ] Optional P2 — FR-8 scheduling entry (cron/systemd example) is still only CLI scripts; bonus backlog below is untouched.
+- [ ] Commit + push this docs/Codespaces update, then delete stale Codespaces to stop compute billing.
 
 ---
 

@@ -19,7 +19,7 @@ from src.db.session import make_session_factory
 from src.logging_setup import get_logger, setup_logging
 from src.services.analysis_service import analyse_pending
 from src.services.ingestion_service import ingest_records, run_ingestion
-from src.services.stats_service import count_feedback, get_summary, get_top_issues, get_trends, list_feedbacks
+from src.services.stats_service import count_feedback, get_feedback, get_summary, get_top_issues, get_trends, list_feedbacks
 
 logger = get_logger("api")
 
@@ -103,6 +103,13 @@ def create_app(session_factory=None) -> FastAPI:
                   offset: int = Query(0, ge=0), db: Session = Depends(get_db)):
         return list_feedbacks(db, start=start, end=end, source=source, sentiment=sentiment,
                               search=search, limit=limit, offset=offset)
+
+    @app.get("/feedbacks/{feedback_id}", response_model=FeedbackOut, tags=["feedback"])
+    def feedback_detail(feedback_id: int, db: Session = Depends(get_db)):
+        fb = get_feedback(db, feedback_id)
+        if fb is None:
+            raise HTTPException(status_code=404, detail="Feedback not found.")
+        return fb
 
     @app.get("/stats/summary", tags=["stats"])
     def summary(start: datetime | None = None, end: datetime | None = None,

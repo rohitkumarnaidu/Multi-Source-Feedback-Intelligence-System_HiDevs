@@ -8,6 +8,7 @@ raw OpenAPI schema at `/openapi.json`. No authentication in the MVP (internal to
 |---|---|
 | `GET /health` | Liveness + total feedback count |
 | `GET /feedbacks?start&end&source&sentiment&search&limit&offset` | Filtered feedback list (includes sentiment + confidence) |
+| `GET /feedbacks/{id}` | Single feedback by id (404 if it does not exist) |
 | `GET /stats/summary?start&end&source&sentiment` | Totals, % pos/neu/neg, avg rating, per-source breakdown |
 | `GET /trends?source&days=7&end` | Daily series + WoW comparison (direction: up/down/flat) |
 | `GET /issues?start&end&source&limit` | All issues ranked by priority score |
@@ -51,6 +52,7 @@ sequenceDiagram
 curl -X POST localhost:8000/ingest/sample-data
 curl "localhost:8000/stats/summary"
 curl "localhost:8000/feedbacks?sentiment=negative&limit=5"
+curl localhost:8000/feedbacks/1        # single review; 404 {"detail": "Feedback not found."} if missing
 curl "localhost:8000/issues?limit=3"
 curl "localhost:8000/trends?days=7"
 curl -X POST localhost:8000/ingest/play -H 'Content-Type: application/json' -d '{"count":200}'

@@ -1,7 +1,9 @@
 # User Manual — for business users (Product Managers, Support, Stakeholders)
 
 You do **not** need any technical knowledge for this dashboard. Everything
-below is done in the browser at `http://localhost:8501`. The page is a
+below is done in the browser at `http://localhost:8501` (in GitHub Codespaces:
+the forwarded **8501** URL from the **Ports** tab — see Installation Option C).
+The page is a
 weekly briefing: a headline that states the finding, a strip of key
 figures, then the evidence underneath.
 

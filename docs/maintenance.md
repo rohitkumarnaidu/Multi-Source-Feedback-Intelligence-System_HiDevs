@@ -13,7 +13,7 @@ flowchart TD
     D --> E[Generate weekly PDF<br/>scripts/make_report.py]
     E --> F[Back up feedback.db]
     F --> G{Code changed?}
-    G -->|Yes| H[pytest -q<br/>40 tests, offline]
+    G -->|Yes| H[pytest -q<br/>41 tests, offline]
     G -->|No| I[Done this week]
     H --> I
 ```
@@ -22,7 +22,7 @@ flowchart TD
 python scripts/ingest.py --source all            # fresh Play + App Store reviews (idempotent)
 python scripts/make_report.py --output weekly_report.pdf   # stakeholder PDF
 ```
-Append `python -m pytest tests -q` after any code change (40 tests, offline, ~10 s).
+Append `python -m pytest tests -q` after any code change (41 tests, offline, ~10 s).
 
 ## Routine care
 | Task | How | Frequency |
@@ -61,6 +61,15 @@ rm feedback.db && python scripts/ingest.py --use-sample-data   # fresh demo DB
 
 **Docker volume stale?**
 `docker compose down -v` wipes the `feedback-data` volume (DB gone — re-seed with sample data). Without `-v` your data persists across restarts.
+
+**Codespaces: dashboard/API unreachable or wrong Python/deps**
+- Use the forwarded URLs from the **Ports** tab (`8501`/`8000`) — `localhost`
+  in your browser is your own machine, not the Codespace.
+- On an *old* Codespace created before `.devcontainer/` existed you are on
+  GitHub's default image (deps were never auto-installed). Create a new
+  Codespace from current `main`, or **Codespaces: Rebuild Container**.
+- `feedback.db` dies with the Codespace — re-seed with
+  `python scripts/ingest.py --use-sample-data` in each new Codespace.
 
 ## Logs
 All modules log via `src/logging_setup.py` as
