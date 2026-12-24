@@ -42,7 +42,7 @@ execs the same `scripts/weekly.sh` (`WorkingDirectory=` = repo root).
 |---|---|---|
 | Check ingestion health | Dashboard loads; or `GET /health`; or `SELECT * FROM ingestion_run ORDER BY id DESC LIMIT 5;` | Weekly |
 | Back up data | Copy `feedback.db` (SQLite) or `pg_dump` — single file/DB, that’s all the state | Weekly |
-| Update dependencies | `pip install -U -r requirements.txt`, run tests, watch for `google-play-scraper` API changes | Monthly |
+| Update dependencies | Bump the exact pin in `requirements.txt` (deps are pinned with `==`), `pip install -r requirements.txt`, run tests, watch for `google-play-scraper` API changes | Monthly |
 | Review top issues | Dashboard “Top issues” + PDF — product decision, not maintenance | Weekly |
 
 ## Troubleshooting

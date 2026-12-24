@@ -138,7 +138,9 @@ flowchart TB
 ```
 
 Local (non-Docker) runs use the same two processes against a local
-`feedback.db`; Alembic manages schema changes for both.
+`feedback.db`; Alembic manages schema changes for both. In Docker,
+compose sets `DATABASE_URL=sqlite:////app/data-db/feedback.db` so the
+DB file lives inside the `feedback-data` volume and persists.
 
 **GitHub Codespaces** runs the same two processes inside
 `.devcontainer/devcontainer.json` (Python 3.11, `pip install -r requirements.txt`

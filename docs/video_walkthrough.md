@@ -40,11 +40,11 @@ timeline
 | 2:50 | Feedback explorer (04) | Search “ads”. Show per-review sentiment + confidence progress bars. |
 | 3:20 | PDF button (05) → download → open PDF | “Same numbers, stakeholder-ready: exec summary, charts, top issues.” Flip through pages. |
 | 3:55 | Swagger `/docs` | Show `/issues/top` and `/trends` responding live. Mention OpenAPI deliverable. |
-| 4:20 | Code tour (60 s) | `src/fetchers`, `src/analysis`, `src/reporting` — “fetching, analysis and reporting are separate modules.” Mention tests: run `pytest -q` (41 passed, ~95% coverage). |
+| 4:20 | Code tour (60 s) | `src/fetchers`, `src/analysis`, `src/reporting` — “fetching, analysis and reporting are separate modules.” Mention tests: run `pytest -q` (41 passed, ~95% coverage) and show the passing `tests` badge / Actions run on the repo page. |
 | 4:50 | Closing | “Live demo needs no keys: Play + App Store fetched for Spotify in testing.” Link docs (`docs/user_manual.md`, `docs/case_study.md`). |
 
 ## After recording
 - [ ] Export MP4 (720p+), name `feedback_intelligence_walkthrough.mp4`
 - [ ] Add the file/link to the submission (and this folder if size permits; otherwise link in README)
-- [ ] Thumbnail = dashboard screenshot with the headline + KPI strip visible
+- [ ] Thumbnail = [`docs/screenshots/dashboard.png`](screenshots/dashboard.png) (headline + KPI strip visible)
 - [ ] Timestamps/chapters from the table above in the video description

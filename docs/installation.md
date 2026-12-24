@@ -123,3 +123,5 @@ python -m pytest tests -q                    # 41 tests
 python -m pytest tests -q --cov=src          # coverage report (>80% required; currently ~95%)
 curl http://localhost:8000/health            # {"status":"ok","feedback_count":344}
 ```
+The same suite also runs in GitHub Actions (`.github/workflows/pytest.yml`,
+Python 3.11) on every push/PR — see the `tests` badge in the README.

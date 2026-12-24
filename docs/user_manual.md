@@ -7,6 +7,8 @@ The page is a
 weekly briefing: a headline that states the finding, a strip of key
 figures, then the evidence underneath.
 
+![Dashboard — headline, KPI strip and sentiment trend](screenshots/dashboard.png)
+
 ## How to read this page (30 seconds)
 
 ```mermaid

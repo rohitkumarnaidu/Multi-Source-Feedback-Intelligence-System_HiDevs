@@ -1,6 +1,6 @@
 # Multi-Source Feedback Intelligence System
 
-[![tests](https://github.com/rohitkumarnaidu/Multi-Source-Feedback-Intelligence-System_HiDevs/actions/workflows/pytest.yml/badge.svg)](https://github.com/rohitkumarnaidu/Multi-Source-Feedback-Intelligence-System_HiDevs/actions/workflows/pytest.yml)
+[![tests](https://img.shields.io/github/actions/workflow/status/rohitkumarnaidu/Multi-Source-Feedback-Intelligence-System_HiDevs/pytest.yml?branch=main)](https://github.com/rohitkumarnaidu/Multi-Source-Feedback-Intelligence-System_HiDevs/actions/workflows/pytest.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-blue.svg)](https://www.python.org/)
 

@@ -150,7 +150,8 @@ Multi-Source-Feedback-Intelligence-System_HiDevs/
 ├── data/sample/              # sample CSV/JSON (offline demo)
 ├── docs/                     # architecture, integration guide, user manual, troubleshooting
 ├── Dockerfile / docker-compose.yml
-└── requirements.txt / .env.example
+├── .devcontainer/ (Codespaces, Python 3.11) · .github/workflows/pytest.yml (CI) · LICENSE (MIT)
+└── requirements.txt (pinned) / .env.example
 ```
 Rule: fetchers know nothing about sentiment; analysis knows nothing about
 Streamlit; dashboard & PDF both read from `services/` — one source of truth.
