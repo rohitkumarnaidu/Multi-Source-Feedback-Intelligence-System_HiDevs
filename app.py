@@ -37,7 +37,8 @@ MOOD = {"positive": "Positive", "neutral": "Neutral", "negative": "Negative", No
 
 CSS = """
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,600;0,8..60,700;1,8..60,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,600;0,700;1,400&display=swap');
 .stApp { background: #FBFBF8; font-family: 'Inter', system-ui, sans-serif; }
 .block-container { padding-top: 3rem; max-width: 1240px; }
 .masthead { border-bottom: 4px double #1C1917; padding-bottom: 16px; margin-bottom: 4px; }
@@ -215,11 +216,14 @@ def main() -> None:
             st.markdown('<div class="side-h">Filters</div>', unsafe_allow_html=True)
             c7, c30, call = st.columns(3)
             if c7.button("7d", use_container_width=True):
-                st.session_state["date_range"] = (max_date - timedelta(days=6), max_date); st.rerun()
+                st.session_state["date_range"] = (max_date - timedelta(days=6), max_date)
+                st.rerun()
             if c30.button("30d", use_container_width=True):
-                st.session_state["date_range"] = (max(max_date - timedelta(days=29), min_date), max_date); st.rerun()
+                st.session_state["date_range"] = (max(max_date - timedelta(days=29), min_date), max_date)
+                st.rerun()
             if call.button("All", use_container_width=True):
-                st.session_state["date_range"] = (min_date, max_date); st.rerun()
+                st.session_state["date_range"] = (min_date, max_date)
+                st.rerun()
             date_range = st.date_input("Date range", key="date_range", min_value=min_date, max_value=max_date)
             source_label = st.selectbox("Source", list(SOURCE_LABELS.values()))
             sentiment_label = st.selectbox("Sentiment", list(SENTIMENT_LABELS.values()))
@@ -279,14 +283,20 @@ def main() -> None:
         spark = _sparkline_svg([d["avg_score"] for d in trends["daily"]])
         st.markdown('<div style="border-top:2px solid #1C1917;margin-top:18px"></div>', unsafe_allow_html=True)
         k1, k2, k3, k4 = st.columns(4)
-        with k1: _stat(k1, "Reviews", f"{summary['total']:,}",
-                       f"{comparison['count_delta']:+d} vs prior period")
-        with k2: _stat(k2, "Average sentiment", f"{summary['avg_score']:+.2f}",
-                       f'<span class="{c1}">{a1} {d_score:+.2f}</span> vs prior period', spark=spark)
-        with k3: _stat(k3, "% negative", f"{summary['pct_negative']:.0f}%",
-                       f'<span class="{c2}">{a2} {d_neg:+.1f} pts</span> vs prior period', value_class="neg-val")
-        with k4: _stat(k4, "Average rating", f"{summary['avg_rating']:.1f} <span class='star'>★</span>" if summary["avg_rating"] is not None else "—",
-                       "out of 5")
+        with k1:
+            _stat(k1, "Reviews", f"{summary['total']:,}",
+                  f"{comparison['count_delta']:+d} vs prior period")
+        with k2:
+            _stat(k2, "Average sentiment", f"{summary['avg_score']:+.2f}",
+                  f'<span class="{c1}">{a1} {d_score:+.2f}</span> vs prior period', spark=spark)
+        with k3:
+            _stat(k3, "% negative", f"{summary['pct_negative']:.0f}%",
+                  f'<span class="{c2}">{a2} {d_neg:+.1f} pts</span> vs prior period', value_class="neg-val")
+        with k4:
+            _stat(k4, "Average rating",
+                  f"{summary['avg_rating']:.1f} <span class='star'>★</span>"
+                  if summary["avg_rating"] is not None else "—",
+                  "out of 5")
         st.markdown('<div style="border-bottom:1px solid #1C1917;margin-bottom:4px"></div>', unsafe_allow_html=True)
 
         # ---- Sections ----
@@ -309,7 +319,8 @@ def main() -> None:
             _source_table(summary["by_source"])
 
         st.markdown('<div class="sec-h">03 · Issues requiring attention</div>', unsafe_allow_html=True)
-        st.markdown('<div class="sec-note">Ranked by priority score = negative reviews × (1 + share negative) × (1 + negativity). Priority is also written as text — colour is never the only signal.</div>',
+        st.markdown('<div class="sec-note">Ranked by priority score = negative reviews × (1 + share negative) '
+                    '× (1 + negativity). Priority is also written as text — colour is never the only signal.</div>',
                     unsafe_allow_html=True)
         if top_issues:
             st.plotly_chart(issues_fig(top_issues))
@@ -336,7 +347,8 @@ def main() -> None:
             st.info("No feedback matches these filters — widen the date range or clear the search.")
 
         st.markdown('<div class="sec-h">05 · Weekly report</div>', unsafe_allow_html=True)
-        st.markdown('<div class="sec-note">A stakeholder-ready PDF of this period — executive summary, KPI comparison, charts and the table above. Figures match this page.</div>',
+        st.markdown('<div class="sec-note">A stakeholder-ready PDF of this period — executive summary, KPI comparison, '
+                    'charts and the table above. Figures match this page.</div>',
                     unsafe_allow_html=True)
         if st.button("Generate weekly PDF report", type="primary"):
             from src.reporting.pdf_report import generate_weekly_report_bytes

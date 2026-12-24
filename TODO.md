@@ -7,15 +7,17 @@
 **Update (2026-12-15):** dashboard redesigned twice from user feedback — editorial weekly-briefing UI, then a full colour-token pass on components/charts/metrics (screenshot-verified via headless Chromium); `.gitignore` hardened after repo scan; documentation updated with Mermaid diagrams (architecture, sequence, ER, deployment, setup, API flow, weekly routine, case-study chart, video timeline) and stale UI descriptions fixed. All changes committed and pushed (12 logical commits on `main`).
 **Update (2026-12-22):** docs refresh + Codespaces support — added `.devcontainer/devcontainer.json` (Python 3.11, auto `pip install -r requirements.txt`, ports 8501/8000 forwarded; before this the repo had **no** Codespaces config and fell back to GitHub's generic multi-language image); implemented the documented-but-missing `GET /feedbacks/{id}` (404 when absent, +test → **41 tests**); fixed stale `requirements.md` header, `docs/api.md`→`api_guide.md` rename, missing `PLAY_LANG`/`PLAY_COUNTRY` in the env table; added Codespaces sections to README/installation/architecture/maintenance/user-manual. **Still open below.**
 
-## ⏳ Remaining / next actions (2026-12-22)
-- [ ] **P1 — Record the Phase 10 video walkthrough** (`docs/video_walkthrough.md`); link the file in README at submission. *Only required deliverable left.*
-- [ ] **P1 — Verify Codespaces end-to-end on a fresh Codespace** from updated `main` (or Rebuild Container on an old one): deps auto-install, open forwarded 8501/8000, ingest sample data. Pre-existing Codespaces do **not** auto-adopt `.devcontainer/`.
+**Update (2026-12-24):** submission polish — GitHub Actions CI (`.github/workflows/pytest.yml`, Python 3.11, tests+coverage on push/PR); MIT `LICENSE`; `requirements.txt` pinned to exact verified versions (all support Python ≥3.11); Docker volume bug fixed (`DATABASE_URL=sqlite:////app/data-db/feedback.db` so the DB really lives in the `feedback-data` volume); FR-8 scheduling entry added (`scripts/weekly.sh` + cron/systemd example in `docs/maintenance.md`); flake8 clean on `src/`+`app.py` (unused import, long lines, one-liner statements); Dec-22 docs/Codespaces commit pushed (`3a015df`) and the stale shutdown Codespace deleted (verified — one Codespace remains).
+
+## ⏳ Remaining / next actions (2026-12-24)
+- [ ] **P1 — Record the Phase 10 video walkthrough** (`docs/video_walkthrough.md`); link the file in README at submission. *Only required deliverable left — needs a human on camera/mic.* (Interim: dashboard screenshot captured 2026-12-24 in `docs/screenshots/dashboard.png`, linked from README.)
+- [ ] **P1 — Verify Codespaces end-to-end on a fresh Codespace** from updated `main` (or Rebuild Container on an old one): deps auto-install, open forwarded 8501/8000, ingest sample data. Pre-existing Codespaces do **not** auto-adopt `.devcontainer/`. (Fresh-venv install of the pinned requirements is the in-repo proxy; the real click-through is a 2-minute owner step.)
 - [ ] Optional (repo owner, GitHub Settings → Codespaces): enable **Prebuilds** for faster Codespace starts — settings-only, not code.
-- [ ] Optional P2 — Add CI (`.github/workflows/pytest.yml`): repo currently has no `.github/` at all, so nothing runs tests on push/PR yet.
-- [ ] Optional P2 — Add a `LICENSE` file (none in repo) before any public submission/release.
-- [ ] Optional P2 — Pin exact dependency versions / add a lockfile: `requirements.txt` uses `>=` ranges, so installs are not byte-reproducible.
-- [ ] Optional P2 — FR-8 scheduling entry (cron/systemd example) is still only CLI scripts; bonus backlog below is untouched.
-- [ ] Commit + push this docs/Codespaces update, then delete stale Codespaces to stop compute billing.
+- [x] ~~CI (`.github/workflows/pytest.yml`)~~ — added 2026-12-24.
+- [x] ~~`LICENSE` file~~ — MIT, added 2026-12-24.
+- [x] ~~Pin exact dependency versions~~ — `requirements.txt` pinned 2026-12-24.
+- [x] ~~FR-8 scheduling entry~~ — `scripts/weekly.sh` + cron/systemd example, 2026-12-24. Bonus backlog below still untouched (by design — bonus only).
+- [x] ~~Commit + push docs/Codespaces update; delete stale Codespaces~~ — done 2026-12-22/24.
 
 ---
 

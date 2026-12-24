@@ -79,7 +79,8 @@ def create_app(session_factory=None) -> FastAPI:
 
     app = FastAPI(
         title="Multi-Source Feedback Intelligence API",
-        description="Aggregates Google Play + App Store + CSV feedback, analyses sentiment, trends and prioritised issues. Demo app: Spotify (configurable via env).",
+        description=("Aggregates Google Play + App Store + CSV feedback, analyses sentiment, "
+                     "trends and prioritised issues. Demo app: Spotify (configurable via env)."),
         version="1.0.0",
     )
     app.state.session_factory = session_factory

@@ -1,8 +1,8 @@
 # Multi-Source Feedback Intelligence System — Requirements
 
-> Status: **Implemented** (Phases 0–9 done & verified 2026-12-22: 41 tests,
-> ~95% coverage, live Play + App Store fetch verified; Phase 10 video recording
-> still pending — see `TODO.md`).
+> Status: **Implemented** (Phases 0–9 done & verified; 2026-12-24: 41 tests,
+> ~95% coverage, live Play + App Store fetch verified, GitHub Actions CI,
+> pinned deps, MIT licence; Phase 10 video recording still pending — see `TODO.md`).
 > Repo today: full system — fetchers, VADER analysis, stats service, Streamlit
 > dashboard, FastAPI/OpenAPI, weekly PDF, Docker, Alembic, sample data (344 rows).
 
@@ -111,7 +111,7 @@ manually reading thousands of reviews.
 - [x] Auto OpenAPI/Swagger UI at `/docs`; request/response schemas validated (Pydantic).
 
 ### FR-8 Scheduling / demo data
-- [x] CLI + optional cron entry to run ingestion→analysis→report weekly.
+- [x] CLI + cron entry to run ingestion→analysis→report weekly (`scripts/weekly.sh`; cron/systemd example in `docs/maintenance.md`).
 - [x] Built-in sample dataset loader (`--use-sample-data`) so dashboard/report work offline with zero network/keys.
 
 ---
@@ -203,7 +203,8 @@ Streamlit; dashboard & PDF both read from `services/` — one source of truth.
 - [x] API docs (FastAPI `/docs` OpenAPI/Swagger, + `docs/api_guide.md` with examples)
 - [x] DB schema + Alembic migration scripts
 - [x] Test suite, **>80% coverage** on core modules (`pytest --cov=src`)
-- [x] `.env.example`, pinned `requirements.txt`
+- [x] `.env.example`, pinned `requirements.txt` (exact `==` versions, Python ≥3.11)
+- [x] GitHub Actions CI (`.github/workflows/pytest.yml`: tests + coverage on push/PR) + MIT `LICENSE`
 
 ### Documentation
 - [x] System architecture diagram (`docs/architecture.md` + diagram, e.g. Mermaid)

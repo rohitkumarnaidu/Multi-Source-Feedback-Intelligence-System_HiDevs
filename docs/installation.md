@@ -59,7 +59,9 @@ Re-running is safe: duplicates are skipped automatically.
 docker compose up --build
 # Dashboard: http://localhost:8501   API + Swagger: http://localhost:8000/docs
 ```
-Data persists in the `feedback-data` volume. On first open, click
+Data persists in the `feedback-data` volume — compose sets
+`DATABASE_URL=sqlite:////app/data-db/feedback.db`, i.e. the DB file lives
+*inside* the mounted volume. On first open, click
 **“Load sample data”** in the dashboard to seed the demo.
 
 ## Option C — GitHub Codespaces (no install)

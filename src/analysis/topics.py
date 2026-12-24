@@ -18,19 +18,36 @@ class Topic:
 
 
 TOPICS: tuple[Topic, ...] = (
-    Topic("Crashes & bugs", "bug", ("crash", "crashes", "crashed", "bug", "freeze", "freezes", "frozen", "glitch", "error", "broken", "not working", "stopped working", "hangs", "lag")),
-    Topic("Playback problems", "bug", ("playback", "buffering", "keeps pausing", "pauses by itself", "song stops", "tracks skip", "skipping songs", "won't play", "will not play", "stutter")),
+    Topic("Crashes & bugs", "bug", (
+        "crash", "crashes", "crashed", "bug", "freeze", "freezes", "frozen", "glitch",
+        "error", "broken", "not working", "stopped working", "hangs", "lag")),
+    Topic("Playback problems", "bug", (
+        "playback", "buffering", "keeps pausing", "pauses by itself", "song stops",
+        "tracks skip", "skipping songs", "won't play", "will not play", "stutter")),
     Topic("Ads", "complaint", ("ads", "adverts", "advertisements", "too many ads", "commercials")),
-    Topic("Premium & pricing", "complaint", ("premium", "price", "pricing", "subscription", "too expensive", "paywall", "charged", "billing", "costs too much")),
-    Topic("Login & account", "bug", ("login", "log in", "sign in", "password", "account locked", "logged out", "otp", "verification code")),
-    Topic("Download & offline", "complaint", ("download", "offline", "downloads disappear", "can't download", "cannot download")),
-    Topic("Recommendations & discovery", "praise", ("recommendations", "discover", "discovery", "suggested songs", "playlists you", "new music finds me", "algorithm")),
-    Topic("Audio quality", "praise", ("sound quality", "audio quality", "bass", "clarity", "quality is great", "great quality")),
-    Topic("UI & design", "complaint", ("ui", "interface", "design", "layout", "confusing", "hard to find", "cluttered", "ux")),
-    Topic("Battery & performance", "bug", ("battery", "drains", "performance", "slow", "sluggish", "heavy", "storage", "overheating")),
+    Topic("Premium & pricing", "complaint", (
+        "premium", "price", "pricing", "subscription", "too expensive", "paywall",
+        "charged", "billing", "costs too much")),
+    Topic("Login & account", "bug", (
+        "login", "log in", "sign in", "password", "account locked", "logged out",
+        "otp", "verification code")),
+    Topic("Download & offline", "complaint", (
+        "download", "offline", "downloads disappear", "can't download", "cannot download")),
+    Topic("Recommendations & discovery", "praise", (
+        "recommendations", "discover", "discovery", "suggested songs", "playlists you",
+        "new music finds me", "algorithm")),
+    Topic("Audio quality", "praise", (
+        "sound quality", "audio quality", "bass", "clarity", "quality is great", "great quality")),
+    Topic("UI & design", "complaint", (
+        "ui", "interface", "design", "layout", "confusing", "hard to find", "cluttered", "ux")),
+    Topic("Battery & performance", "bug", (
+        "battery", "drains", "performance", "slow", "sluggish", "heavy", "storage", "overheating")),
     Topic("Shuffle & playlists", "complaint", ("shuffle", "repeats the same", "same songs over")),
-    Topic("Updates & changes", "complaint", ("after the update", "since the update", "new update", "update ruined", "changed", "removed feature", "update broke")),
-    Topic("Customer support", "complaint", ("support", "customer service", "no response", "help desk", "refund")),
+    Topic("Updates & changes", "complaint", (
+        "after the update", "since the update", "new update", "update ruined",
+        "changed", "removed feature", "update broke")),
+    Topic("Customer support", "complaint", (
+        "support", "customer service", "no response", "help desk", "refund")),
 )
 
 FEATURE_REQUEST_PHRASES = (

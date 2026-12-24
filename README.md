@@ -1,5 +1,9 @@
 # Multi-Source Feedback Intelligence System
 
+[![tests](https://github.com/rohitkumarnaidu/Multi-Source-Feedback-Intelligence-System_HiDevs/actions/workflows/pytest.yml/badge.svg)](https://github.com/rohitkumarnaidu/Multi-Source-Feedback-Intelligence-System_HiDevs/actions/workflows/pytest.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-blue.svg)](https://www.python.org/)
+
 Aggregates feedback from **Google Play Store**, **Apple App Store (RSS)** and
 **survey CSV exports** — keyless, no API keys needed — then analyses sentiment
 (VADER with confidence scores), detects trends, flags critical issues by
@@ -15,9 +19,10 @@ change two ids in `.env` to monitor any other app.
 > [Maintenance & troubleshooting](docs/maintenance.md) · [Case study](docs/case_study.md) ·
 > [Video walkthrough script](docs/video_walkthrough.md)
 >
-> **Status (2026-12-22):** Phases 0–9 done & verified (41 tests, ~95% coverage,
-> live Play + App Store fetch verified). Only required item left: record the
-> Phase 10 video walkthrough — see [`TODO.md`](TODO.md).
+> **Status (2026-12-24):** Phases 0–9 done & verified (41 tests, ~95% coverage,
+> live Play + App Store fetch verified, GitHub Actions CI, pinned deps, MIT
+> licence, Docker DB now persisted in its volume). Only required item left:
+> record the Phase 10 video walkthrough — see [`TODO.md`](TODO.md).
 > Needs **Python 3.11+** (3.11 in Docker/Codespaces, also verified on 3.14).
 
 ## GitHub Codespaces — zero-install (recommended for reviewers)
@@ -46,11 +51,14 @@ KPI strip (30-second answer), try the sidebar filters (`7d`/`30d`/`All`
 presets, source, sentiment, rating, search), check the ranked issues table
 (**■ CRITICAL — Crashes & bugs** first), then **Generate weekly PDF report**.
 
+![Dashboard — headline, KPI strip and sentiment trend](docs/screenshots/dashboard.png)
+
 ## Live data
 ```sh
 python scripts/ingest.py --source all --count 200     # Play (google-play-scraper) + App Store RSS
 python scripts/ingest.py --source csv --csv survey_export.csv
 python scripts/make_report.py --output weekly_report.pdf
+./scripts/weekly.sh   # same pipeline end-to-end (FR-8; cron example in docs/maintenance.md)
 ```
 Verified live against Spotify: Play 20/20 and App Store 50/50 fetched+analysed
 (App Store RSS caps at ~50 most-recent per storefront). Re-running ingestion
@@ -74,6 +82,7 @@ docker compose up --build   # dashboard :8501, API :8000
 ```sh
 python -m pytest tests -q                          # 41 tests, offline (fixtures, no network)
 python -m pytest tests -q --cov=src --cov-report=term-missing   # ~95% coverage of src/
+# Same suite runs in GitHub Actions (.github/workflows/pytest.yml) on every push/PR.
 alembic upgrade head                                # create schema via migrations
 ```
 
@@ -102,7 +111,7 @@ Priority score: `negative_count × (1 + neg_ratio) × (1 + max(0, −avg_sentime
 ## Configuration
 Copy `.env.example` to `.env` if you need overrides. Key vars:
 `DATABASE_URL` (SQLite default; Postgres-ready), `PLAY_PACKAGE_ID`,
-`APPSTORE_APP_ID`, `APPSTORE_COUNTRY`, `PLAY_COUNT`, `LOG_LEVEL`.
+`APPSTORE_APP_ID`, `APPSTORE_COUNTRY`, `PLAY_COUNT`, `PLAY_LANG`, `PLAY_COUNTRY`, `LOG_LEVEL`.
 No secrets are required by any MVP source; never commit `.env`.
 
 ## Known limitations (honest list)

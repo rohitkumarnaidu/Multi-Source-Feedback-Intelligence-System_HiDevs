@@ -1,7 +1,7 @@
 """Read-side statistics shared by API, dashboard and PDF (single source of truth)."""
 from __future__ import annotations
 
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timezone
 
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session, joinedload

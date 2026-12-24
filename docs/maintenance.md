@@ -24,6 +24,19 @@ python scripts/make_report.py --output weekly_report.pdf   # stakeholder PDF
 ```
 Append `python -m pytest tests -q` after any code change (41 tests, offline, ~10 s).
 
+## Scheduling (FR-8) — cron example
+[`scripts/weekly.sh`](../scripts/weekly.sh) runs the whole pipeline
+(ingest → analyse → weekly PDF; dedupe-safe). Weekly cron entry
+(Mondays 09:00) — adjust paths, then `crontab -e`:
+
+```cron
+mkdir -p logs   # once, in the repo root
+0 9 * * 1 /path/to/this/repo/scripts/weekly.sh >> /path/to/this/repo/logs/weekly.log 2>&1
+```
+
+systemd equivalent: a weekly `OnCalendar=Mon 09:00` timer whose service
+execs the same `scripts/weekly.sh` (`WorkingDirectory=` = repo root).
+
 ## Routine care
 | Task | How | Frequency |
 |---|---|---|

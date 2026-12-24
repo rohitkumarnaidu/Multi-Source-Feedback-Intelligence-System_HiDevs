@@ -6,7 +6,7 @@ services:
     volumes:
       - feedback-data:/app/data-db
     environment:
-      DATABASE_URL: sqlite:///./feedback.db
+      DATABASE_URL: sqlite:////app/data-db/feedback.db
     command: ["streamlit", "run", "app.py", "--server.address=0.0.0.0", "--server.port=8501"]
 
   api:
@@ -16,7 +16,7 @@ services:
     volumes:
       - feedback-data:/app/data-db
     environment:
-      DATABASE_URL: sqlite:///./feedback.db
+      DATABASE_URL: sqlite:////app/data-db/feedback.db
     command: ["uvicorn", "src.api.main:app", "--host", "0.0.0.0", "--port", "8000"]
 
 volumes:
